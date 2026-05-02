@@ -1,0 +1,3 @@
+member_casual,total_rides,min_ride_length_in_min,max_ride_length_in_min,percentage_of_total,avg_ride_length_in_mins
+casual,6545494,1.0,156450.4,39.91,31.49
+member,9853364,1.0,93793.52,60.09,13.44

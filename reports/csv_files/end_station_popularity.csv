@@ -1,0 +1,1892 @@
+start_station_name,member_casual,tota_rides,avg_ride_length_in_mins
+Streeter Dr & Grand Ave,casual,198888,41.03
+Millennium Park,casual,98928,41.25
+Michigan Ave & Oak St,casual,90765,39.92
+Theater on the Lake,casual,73266,36.86
+DuSable Lake Shore Dr & Monroe St,casual,68268,38.6
+DuSable Lake Shore Dr & North Blvd,casual,63539,30.68
+Shedd Aquarium,casual,61265,34.09
+Wells St & Concord Ln,casual,52860,19.99
+Indiana Ave & Roosevelt Rd,casual,50223,38.72
+Clark St & Lincoln Ave,casual,49470,27.04
+Clark St & Armitage Ave,casual,47484,26.33
+Wabash Ave & Grand Ave,casual,46905,39.96
+Clark St & Elm St,casual,45870,26.01
+Dusable Harbor,casual,44930,38.7
+Michigan Ave & Washington St,casual,43406,40.39
+Wells St & Elm St,casual,42753,18.75
+Michigan Ave & Lake St,casual,41313,40.94
+Michigan Ave & 8th St,casual,39839,42.55
+Broadway & Barry Ave,casual,39692,23.2
+Sheffield Ave & Waveland Ave,casual,39448,26.21
+Montrose Harbor,casual,38819,38.18
+LaSalle St & Illinois St,casual,37673,26.85
+Wilton Ave & Belmont Ave,casual,37221,22.53
+Fairbanks Ct & Grand Ave,casual,37183,39.81
+Lake Shore Dr & Monroe St,casual,36841,48.67
+Larrabee St & Webster Ave,casual,36694,19.96
+Clark St & Newport St,casual,36465,20.4
+Wells St & Evergreen Ave,casual,35967,20.34
+Dearborn St & Erie St,casual,35854,27.26
+Lakeview Ave & Fullerton Pkwy,casual,35665,27.53
+Adler Planetarium,casual,34997,42.23
+Clark St & Wrightwood Ave,casual,33912,21.52
+Wells St & Huron St,casual,33218,19.87
+Damen Ave & Pierce Ave,casual,32724,23.58
+St. Clair St & Erie St,casual,32641,33.58
+Wabash Ave & Roosevelt Rd,casual,32068,37.97
+Halsted St & Roscoe St,casual,31772,22.2
+Wabash Ave & Wacker Pl,casual,31313,41.92
+Lake Shore Dr & North Blvd,casual,30634,40.95
+New St & Illinois St,casual,30586,31.82
+Lincoln Ave & Fullerton Ave,casual,30318,19.39
+Ashland Ave & Division St,casual,30001,22.11
+State St & Randolph St,casual,29660,41.94
+Clark St & Drummond Pl,casual,29591,23.13
+Dearborn Pkwy & Delaware Pl,casual,29293,25.31
+Wells St & Hubbard St,casual,28248,21.99
+Broadway & Cornelia Ave,casual,28178,26.31
+Southport Ave & Roscoe St,casual,28122,20.41
+Lincoln Park Conservatory,casual,28108,38.98
+Kingsbury St & Kinzie St,casual,28099,20.4
+Rush St & Cedar St,casual,28060,28.25
+Green St & Madison St,casual,27593,20.85
+State St & Kinzie St,casual,27404,32.47
+Pine Grove Ave & Waveland Ave,casual,27258,30.98
+Buckingham Fountain,casual,27183,57.08
+Stockton Dr & Wrightwood Ave,casual,26850,26.7
+Columbus Dr & Randolph St,casual,26336,38.93
+Michigan Ave & Jackson Blvd,casual,26323,39.32
+Clark St & Schiller St,casual,25905,26.52
+Southport Ave & Waveland Ave,casual,25329,20.02
+Halsted St & Wrightwood Ave,casual,25109,20.74
+Wabash Ave & 9th St,casual,24990,38.73
+Broadway & Waveland Ave,casual,24883,21.71
+Desplaines St & Kinzie St,casual,24789,18.92
+Lakefront Trail & Bryn Mawr Ave,casual,24536,42.61
+Sheffield Ave & Wellington Ave,casual,24376,19.79
+Sheffield Ave & Webster Ave,casual,24308,18.47
+Sheffield Ave & Wrightwood Ave,casual,24066,16.82
+Broadway & Belmont Ave,casual,24055,27.96
+Mies van der Rohe Way & Chestnut St,casual,23884,36.71
+Clark St & Wellington Ave,casual,23800,20.93
+Clark St & North Ave,casual,23528,31.03
+DuSable Lake Shore Dr & Diversey Pkwy,casual,23350,27.46
+DuSable Lake Shore Dr & Belmont Ave,casual,23277,30.91
+Halsted St & Dickens Ave,casual,23218,20.37
+Clark St & Grace St,casual,23218,21.41
+Rush St & Superior St,casual,22969,31.03
+Michigan Ave & Pearson St,casual,22617,38.56
+Halsted St & Clybourn Ave,casual,22495,18.23
+Federal St & Polk St,casual,22439,27.57
+Sheffield Ave & Fullerton Ave,casual,22199,19.36
+Clinton St & Madison St,casual,22162,27.85
+Wilton Ave & Diversey Pkwy,casual,22059,22.35
+Wood St & Milwaukee Ave,casual,21564,25.61
+Kedzie Ave & Milwaukee Ave,casual,21451,29.99
+Sedgwick St & North Ave,casual,21448,22.33
+Shore Dr & 55th St,casual,21248,47.33
+Racine Ave & Belmont Ave,casual,21119,18.98
+Clark St & Lake St,casual,20902,31.47
+Milwaukee Ave & Grand Ave,casual,20857,18.95
+Pine Grove Ave & Irving Park Rd,casual,20828,30.56
+DuSable Lake Shore Dr & Wellington Ave,casual,20574,29.27
+Franklin St & Jackson Blvd,casual,19652,30.46
+Mies van der Rohe Way & Chicago Ave,casual,19474,34.04
+Cityfront Plaza Dr & Pioneer Ct,casual,19412,37.25
+Sheridan Rd & Montrose Ave,casual,19272,25.58
+Sedgwick St & Webster Ave,casual,19063,21.9
+McClurg Ct & Erie St,casual,19019,37.18
+LaSalle Dr & Huron St,casual,18988,27.4
+Franklin St & Illinois St,casual,18904,20.59
+Kingsbury St & Erie St,casual,18885,19.44
+Dearborn St & Monroe St,casual,18856,29.73
+Sheridan Rd & Irving Park Rd,casual,18794,21.3
+Ritchie Ct & Banks St,casual,18695,27.36
+Southport Ave & Wrightwood Ave,casual,18477,16.03
+Field Blvd & South Water St,casual,18421,35.11
+Damen Ave & Cortland St,casual,18380,24.78
+Lincoln Ave & Diversey Pkwy,casual,18321,18.11
+Field Museum,casual,18208,36.38
+McClurg Ct & Ohio St,casual,18181,33.66
+Michigan Ave & Madison St,casual,18058,35.47
+Fort Dearborn Dr & 31st St,casual,18049,54.34
+Morgan St & Lake St,casual,17937,23.7
+Daley Center Plaza,casual,17699,28.63
+California Ave & Milwaukee Ave,casual,17479,25.96
+Broadway & Sheridan Rd,casual,17451,22.52
+Greenview Ave & Fullerton Ave,casual,17385,18.81
+Michigan Ave & 14th St,casual,17273,31.92
+Burnham Harbor,casual,17141,41.9
+Honore St & Division St,casual,17131,21.25
+Cannon Dr & Fullerton Ave,casual,17130,45.67
+Southport Ave & Wellington Ave,casual,17083,18.12
+Green St & Randolph St,casual,17053,22.74
+Franklin St & Lake St,casual,17021,26.0
+Clark St & Chicago Ave,casual,17009,25.42
+Clark St & Winnemac Ave,casual,16977,25.83
+Ellis Ave & 60th St,casual,16837,19.87
+Stetson Ave & South Water St,casual,16836,38.69
+Peoria St & Jackson Blvd,casual,16626,22.04
+Bissell St & Armitage Ave,casual,16600,21.01
+Milwaukee Ave & Wabansia Ave,casual,16599,25.61
+Clinton St & Lake St,casual,16595,20.63
+Wabash Ave & Adams St,casual,16372,41.98
+Michigan Ave & Ida B Wells Dr,casual,16203,42.46
+Orleans St & Merchandise Mart Plaza,casual,16173,19.74
+Clinton St & Washington Blvd,casual,16128,20.91
+Lakefront Trail & Wilson Ave,casual,16120,41.0
+Kimbark Ave & 53rd St,casual,16030,28.69
+University Ave & 57th St,casual,15996,19.33
+Canal St & Adams St,casual,15876,24.28
+Clark St & Berwyn Ave,casual,15682,25.28
+Clarendon Ave & Junior Ter,casual,15628,30.25
+Sheffield Ave & Kingsbury St,casual,15458,17.24
+Wentworth Ave & Cermak Rd,casual,15412,38.09
+Clark St & Randolph St,casual,15412,29.85
+Southport Ave & Belmont Ave,casual,15366,18.6
+Burling St & Diversey Pkwy,casual,15007,20.38
+Damen Ave & Chicago Ave,casual,14769,22.33
+State St & Harrison St,casual,14730,41.46
+Canal St & Madison St,casual,14655,24.76
+Dayton St & North Ave,casual,14605,18.47
+Franklin St & Chicago Ave,casual,14582,20.69
+Clarendon Ave & Gordon Ter,casual,14558,26.7
+Wells St & Polk St,casual,14441,29.72
+Ogden Ave & Chicago Ave,casual,14423,18.21
+Larrabee St & Division St,casual,14361,22.49
+Racine Ave & Fullerton Ave,casual,14307,19.32
+Desplaines St & Randolph St,casual,14284,23.28
+Sheffield Ave & Willow St,casual,14192,18.2
+Lake Shore Dr & Belmont Ave,casual,14179,36.8
+Ravenswood Ave & Lawrence Ave,casual,14150,21.52
+Clinton St & Jackson Blvd,casual,13887,21.41
+Lake Shore Dr & Wellington Ave,casual,13636,37.89
+Clifton Ave & Armitage Ave,casual,13537,20.3
+Southport Ave & Clybourn Ave,casual,13480,22.58
+Larrabee St & Kingsbury St,casual,13465,19.67
+Lake Shore Dr & Diversey Pkwy,casual,13357,36.3
+Michigan Ave & 18th St,casual,13332,38.73
+Marine Dr & Ainslie St,casual,13228,38.56
+Rush St & Hubbard St,casual,12994,34.06
+Ashland Ave & Blackhawk St,casual,12994,22.55
+Halsted St & Willow St,casual,12905,24.88
+Franklin St & Monroe St,casual,12803,28.9
+Western Ave & Winnebago Ave,casual,12773,27.46
+Lake Shore Dr & Ohio St,casual,12756,46.58
+Calumet Ave & 18th St,casual,12722,38.73
+Damen Ave & Division St,casual,12629,20.85
+Aberdeen St & Randolph St,casual,12582,23.83
+Franklin St & Adams St (Temp),casual,12527,28.46
+Paulina Ave & North Ave,casual,12500,23.61
+Larrabee St & Armitage Ave,casual,12362,21.51
+Eckhart Park,casual,12284,26.46
+Orleans St & Chestnut St (NEXT Apts),casual,12223,20.35
+State St & Chicago Ave,casual,12194,21.05
+State St & Pearson St,casual,12153,41.41
+McCormick Place,casual,12124,37.74
+Carpenter St & Huron St,casual,12042,17.85
+Ogden Ave & Race Ave,casual,11757,21.91
+Aberdeen St & Jackson Blvd,casual,11740,19.08
+Ellis Ave & 55th St,casual,11729,18.92
+Sedgwick St & Huron St,casual,11674,18.2
+Sangamon St & Washington Blvd,casual,11300,24.04
+Clark St & Leland Ave,casual,11291,23.49
+State St & Van Buren St,casual,11232,49.42
+Desplaines St & Jackson Blvd,casual,11191,20.67
+Broadway & Granville Ave,casual,11087,45.75
+Lake Park Ave & 53rd St,casual,11008,39.72
+Cornell Ave & Hyde Park Blvd,casual,10971,51.33
+Museum of Science and Industry,casual,10789,54.59
+Wabash Ave & 16th St,casual,10776,34.53
+Broadway & Argyle St,casual,10753,32.25
+Clinton St & Roosevelt Rd,casual,10650,22.09
+Broadway & Thorndale Ave,casual,10588,41.16
+Halsted St & Maxwell St,casual,10439,21.78
+Clark St & Bryn Mawr Ave,casual,10405,28.31
+Sheridan Rd & Buena Ave,casual,10391,27.24
+Wells St & Walton St,casual,10363,25.71
+Ashland Ave & Wrightwood Ave,casual,10348,22.06
+Racine Ave & Wrightwood Ave,casual,10324,19.81
+Loomis St & Lexington St,casual,10324,23.16
+Western Ave & Walton St,casual,10105,24.64
+LaSalle St & Washington St,casual,10066,30.74
+Ashland Ave & Grace St,casual,9826,23.67
+Noble St & Milwaukee Ave,casual,9821,39.88
+Dearborn St & Van Buren St,casual,9799,39.64
+LaSalle St & Jackson Blvd,casual,9798,29.68
+Delano Ct & Roosevelt Rd,casual,9774,29.44
+Greenview Ave & Diversey Pkwy,casual,9676,19.56
+Dearborn St & Adams St,casual,9672,31.53
+Broadway & Berwyn Ave,casual,9668,32.02
+Canal St & Monroe St,casual,9645,23.5
+Aberdeen St & Monroe St,casual,9570,22.58
+Clarendon Ave & Leland Ave,casual,9566,40.12
+Ashland Ave & Chicago Ave,casual,9515,18.86
+Logan Blvd & Elston Ave,casual,9509,24.45
+Ada St & Washington Blvd,casual,9489,18.98
+Orleans St & Hubbard St,casual,9404,18.07
+Larrabee St & North Ave,casual,9366,24.15
+Damen Ave & Charleston St,casual,9272,21.58
+May St & Taylor St,casual,9267,24.46
+Damen Ave & Thomas St (Augusta Blvd),casual,9211,21.16
+Humboldt Blvd & Armitage Ave,casual,8983,26.94
+Leavitt St & North Ave,casual,8958,23.69
+900 W Harrison St,casual,8958,20.47
+Fairbanks St & Superior St,casual,8940,33.7
+Southport Ave & Irving Park Rd,casual,8905,21.29
+Campbell Ave & North Ave,casual,8866,22.2
+California Ave & Cortez St,casual,8856,22.81
+Racine Ave & 18th St,casual,8848,24.85
+Winthrop Ave & Lawrence Ave,casual,8798,25.32
+Jefferson St & Monroe St,casual,8797,22.1
+Wacker Dr & Washington St,casual,8769,23.7
+Elston Ave & Cortland St,casual,8767,16.47
+Benson Ave & Church St,casual,8720,41.52
+Lake Park Ave & 56th St,casual,8602,31.24
+Walsh Park,casual,8593,29.83
+Seeley Ave & Roscoe St,casual,8555,22.25
+Woodlawn Ave & 55th St,casual,8540,29.61
+Western Ave & Leland Ave,casual,8503,24.86
+Chicago Ave & Sheridan Rd,casual,8401,49.78
+Clark St & 9th St (AMLI),casual,8395,28.07
+Canal St & Jackson Blvd,casual,8383,21.98
+Broadway & Ridge Ave,casual,8335,33.08
+Sheridan Rd & Loyola Ave,casual,8323,55.05
+Sheridan Rd & Noyes St (NU),casual,8272,29.34
+Ashland Ave & Grand Ave,casual,8257,23.68
+Lincoln Ave & Roscoe St,casual,8117,23.79
+Sheridan Rd & Lawrence Ave,casual,8063,29.94
+Bissell St & Armitage Ave*,casual,8011,22.11
+Damen Ave & Wellington Ave,casual,7989,21.74
+Wood St & Chicago Ave,casual,7975,20.09
+Canal St & Taylor St,casual,7893,20.47
+Blue Island Ave & 18th St,casual,7881,34.18
+Calumet Ave & 21st St,casual,7858,45.99
+Green St & Randolph St*,casual,7849,24.91
+Clark St & Montrose Ave,casual,7802,23.9
+Leavitt St & Armitage Ave,casual,7731,23.39
+Morgan St & Polk St,casual,7678,17.71
+Western Ave & Division St,casual,7673,22.51
+Ashland Ave & Lake St,casual,7622,21.27
+California Ave & Division St,casual,7588,32.93
+Leavitt St & Chicago Ave,casual,7512,20.49
+Lincoln Ave & Belmont Ave,casual,7501,20.93
+Morgan St & 18th St,casual,7498,25.88
+Halsted St & Polk St,casual,7432,16.63
+Lake Park Ave & 35th St,casual,7390,80.54
+Sedgwick St & Schiller St,casual,7356,25.96
+Ashland Ave & Augusta Blvd,casual,7332,20.97
+Ashland Ave & Wellington Ave,casual,7264,25.69
+Spaulding Ave & Armitage Ave,casual,7261,28.56
+Sangamon St & Lake St,casual,7258,20.15
+Clybourn Ave & Division St,casual,7151,25.15
+Lincoln Ave & Belle Plaine Ave,casual,7039,22.6
+California Ave & North Ave,casual,7000,29.6
+Financial Pl & Ida B Wells Dr,casual,6976,30.98
+Lincoln Ave & Sunnyside Ave,casual,6944,23.54
+Damen Ave & Grand Ave,casual,6919,24.0
+McClurg Ct & Illinois St,casual,6740,46.4
+Broadway & Wilson Ave,casual,6721,29.27
+Larrabee St & Oak St,casual,6714,24.43
+Kedzie Ave & Palmer Ct,casual,6709,30.63
+Blackstone Ave & Hyde Park Blvd,casual,6658,44.36
+Albany Ave & Bloomingdale Ave,casual,6655,33.56
+Wabash Ave & Cermak Rd,casual,6610,35.02
+Milwaukee Ave & Rockwell St,casual,6608,24.26
+Broadway & Wilson - Truman College Vaccination Site,casual,6598,26.75
+California Ave & Fletcher St,casual,6595,34.08
+Ellis Ave & 58th St,casual,6587,22.56
+Wolcott (Ravenswood) Ave & Montrose Ave,casual,6580,22.73
+Wood St & Augusta Blvd,casual,6494,21.0
+Damen Ave & Clybourn Ave,casual,6466,25.28
+Paulina St & 18th St,casual,6436,39.86
+Loomis St & Jackson Blvd,casual,6416,27.55
+LaSalle St & Adams St,casual,6386,31.46
+Stave St & Armitage Ave,casual,6324,30.22
+Damen Ave & Foster Ave,casual,6266,26.68
+Ravenswood Ave & Irving Park Rd,casual,6245,23.14
+Orleans St & Elm St,casual,6238,20.72
+MLK Jr Dr & 29th St,casual,6228,40.24
+Central Park Ave & Bloomingdale Ave,casual,6086,39.48
+Larrabee St & Menomonee St,casual,6084,23.49
+Damen Ave & Leland Ave,casual,6014,23.41
+California Ave & Altgeld St,casual,5982,29.16
+Lincoln Ave & Waveland Ave,casual,5941,23.81
+Leavitt St & Belmont Ave,casual,5929,21.14
+Damen Ave & Melrose Ave,casual,5914,23.13
+DuSable Lake Shore Dr & Ohio St,casual,5821,33.82
+Racine Ave & Randolph St,casual,5794,36.07
+Glenwood Ave & Morse Ave,casual,5687,32.17
+Campbell Ave & Fullerton Ave,casual,5626,28.33
+Troy St & North Ave,casual,5559,31.88
+Racine Ave & Washington Blvd,casual,5504,20.92
+Clark St & Ida B Wells Dr,casual,5473,86.5
+Ashland Ave & Belle Plaine Ave,casual,5296,20.41
+Ellis Ave & 53rd St,casual,5280,27.14
+California Ave & Francis Pl (Temp),casual,5265,26.13
+Wood St & Hubbard St,casual,5189,19.54
+Morgan St & Lake St*,casual,5157,20.72
+State St & 33rd St,casual,5133,26.59
+Halsted St & Fulton St,casual,5114,18.24
+Throop St & Taylor St,casual,5072,20.19
+Lincoln Ave & Addison St,casual,5068,24.36
+Chicago Ave & Washington St,casual,5048,41.56
+Halsted St & Roosevelt Rd,casual,4955,21.99
+Sheridan Rd & Columbia Ave,casual,4871,43.9
+State St & 19th St,casual,4830,41.02
+Damen Ave & Cullerton St,casual,4791,33.33
+Damen Ave & Madison St,casual,4736,32.97
+Green St & Washington Blvd,casual,4709,19.05
+Paulina St & Flournoy St,casual,4694,20.77
+Richmond St & Diversey Ave,casual,4687,32.15
+California Ave & Montrose Ave,casual,4683,34.34
+Wells St & 19th St,casual,4680,33.49
+Winchester Ave & Elston Ave,casual,4618,23.66
+Lincoln Ave & Roscoe St*,casual,4582,20.8
+N Green St & W Lake St,casual,4579,15.33
+Kosciuszko Park,casual,4563,45.25
+Emerald Ave & 31st St,casual,4535,24.99
+Lake Park Ave & 47th St,casual,4450,60.6
+Elston Ave & Wabansia Ave,casual,4449,18.63
+Elizabeth (May) St & Fulton St,casual,4433,25.68
+Clark St & Elmdale Ave,casual,4404,40.78
+Rhodes Ave & 32nd St,casual,4380,53.64
+St. Louis Ave & Fullerton Ave,casual,4375,25.97
+Leavitt St & Division St,casual,4349,24.64
+Paulina St & Montrose Ave,casual,4277,25.77
+Clinton St & Tilden St,casual,4225,38.76
+Damen Ave & Sunnyside Ave,casual,4153,25.14
+University Library (NU),casual,4137,49.45
+Morgan Ave & 14th Pl,casual,4122,31.42
+Clinton St & 18th St,casual,4118,33.05
+Sheridan Rd & Greenleaf Ave,casual,4107,62.64
+Wolcott Ave & Polk St,casual,4106,27.78
+Western Ave & Roscoe St,casual,4080,25.83
+Laflin St & Cullerton St,casual,4072,35.03
+Talman Ave & Addison St,casual,4036,27.77
+63rd St Beach,casual,4022,58.0
+Southport Ave & Clark St,casual,3989,22.44
+Cottage Grove Ave & Oakwood Blvd,casual,3964,62.99
+Ravenswood Ave & Berteau Ave,casual,3940,23.86
+Damen Ave & Walnut (Lake) St,casual,3925,20.39
+Morgan St & 31st St,casual,3895,33.43
+Avers Ave & Belmont Ave,casual,3885,46.89
+Racine Ave & Congress Pkwy,casual,3884,19.78
+Halsted St & 18th St,casual,3879,27.35
+Clark St & Schreiber Ave,casual,3855,62.57
+Leavitt St & Addison St,casual,3818,25.65
+Buckingham Fountain (Temp),casual,3810,31.22
+California Ave & Byron St,casual,3762,38.77
+Claremont Ave & Hirsch St,casual,3734,27.06
+May St & Cullerton St,casual,3673,27.5
+Sheridan Rd & Argyle St,casual,3649,24.32
+Central Park Ave & Elbridge Ave,casual,3640,33.65
+Leavitt St & Lawrence Ave,casual,3639,32.91
+Western Ave & Congress Pkwy,casual,3607,30.79
+Troy St & Elston Ave,casual,3538,30.21
+Racine Ave & 15th St,casual,3502,36.26
+Greenview Ave & Jarvis Ave,casual,3502,29.05
+Greenwood Ave & 47th St,casual,3485,42.92
+Harper Ave & 59th St,casual,3410,34.37
+Oakley Ave & Irving Park Rd,casual,3409,25.46
+Lincoln Ave & Belmont Ave (Temp),casual,3361,17.37
+Lincoln Ave & Winona St,casual,3346,35.16
+Washtenaw Ave & Lawrence Ave,casual,3344,37.65
+Kimball Ave & Belmont Ave,casual,3340,30.1
+State St & 35th St,casual,3331,48.93
+Spaulding Ave & Division St,casual,3320,42.29
+Calumet Ave & 33rd St,casual,3309,50.53
+Indiana Ave & 26th St,casual,3300,42.09
+Clark St & Lunt Ave,casual,3239,26.4
+South Shore Dr & 71st St,casual,3085,56.78
+Halsted St & 21st St,casual,3062,25.64
+Francisco Ave & Foster Ave,casual,3049,53.59
+Indiana Ave & 31st St,casual,3028,43.7
+Smith Park,casual,3015,26.68
+Rockwell St & Eastwood Ave,casual,3005,29.3
+Halsted St & 35th St,casual,3000,28.61
+Western Ave & Fillmore St,casual,2978,33.76
+Woodlawn Ave & Lake Park Ave,casual,2968,65.91
+Central Park Ave & North Ave,casual,2893,46.73
+Canal St & Harrison St,casual,2870,25.99
+Western Ave & Monroe St,casual,2848,70.72
+South Shore Dr & 67th St,casual,2796,130.78
+Wentworth Ave & 24th St (Temp),casual,2771,60.78
+Burling St (Halsted) & Diversey Pkwy (Temp),casual,2760,31.2
+Artesian Ave & Hubbard St,casual,2744,23.42
+Wood St & Taylor St (Temp),casual,2726,18.27
+Christiana Ave & Lawrence Ave,casual,2721,60.38
+Campbell Ave & Montrose Ave,casual,2697,33.04
+Hoyne Ave & Balmoral Ave,casual,2685,26.91
+W Oakdale Ave & N Broadway,casual,2680,16.19
+Halsted St & Archer Ave,casual,2679,36.11
+Clark St & Columbia Ave,casual,2629,29.91
+Cottage Grove Ave & 51st St,casual,2620,51.23
+MLK Jr Dr & Pershing Rd,casual,2579,60.74
+Albany Ave & Montrose Ave,casual,2562,33.4
+Marshfield Ave & Cortland St,casual,2557,27.34
+Keystone Ave & Fullerton Ave,casual,2530,53.16
+Kedzie Ave & Leland Ave,casual,2492,36.65
+Paulina St & Howard St,casual,2478,58.6
+Calumet Ave & 35th St,casual,2469,39.85
+Glenwood Ave & Touhy Ave,casual,2431,56.61
+Avondale Ave & Irving Park Rd,casual,2423,28.92
+Ogden Ave & Congress Pkwy,casual,2389,39.12
+Monticello Ave & Irving Park Rd,casual,2378,37.82
+Eastlake Ter & Rogers Ave,casual,2371,42.35
+Wentworth Ave & 35th St,casual,2367,54.86
+Evanston Civic Center,casual,2359,41.11
+Winchester (Ravenswood) Ave & Balmoral Ave,casual,2331,27.43
+Warren Park West,casual,2330,39.38
+Wentworth Ave & 33rd St,casual,2283,38.04
+Cottage Grove Ave & 47th St,casual,2276,134.8
+Emerald Ave & 28th St,casual,2258,31.47
+Elizabeth St & Randolph St,casual,2255,16.57
+Shields Ave & 31st St,casual,2215,25.6
+Ashland Ave & 13th St,casual,2190,32.1
+Sawyer Ave & Irving Park Rd,casual,2181,31.38
+Western Ave & Granville Ave,casual,2171,47.47
+Wentworth Ave & Cermak Rd*,casual,2168,33.92
+Western Ave & 21st St,casual,2148,27.64
+Hampden Ct & Diversey Ave,casual,2134,13.65
+Halsted St & North Branch St,casual,2129,25.66
+Shields Ave & 28th Pl,casual,2119,24.49
+Cherry Ave & Blackhawk St,casual,2113,19.57
+Kedzie Ave & Foster Ave,casual,2065,43.18
+Dorchester Ave & 63rd St,casual,2023,63.26
+Wallace St & 35th St,casual,1994,28.21
+MLK Jr Dr & 47th St,casual,1993,62.98
+Prairie Ave & 43rd St,casual,1977,60.76
+Central St Metra,casual,1974,51.91
+Manor Ave & Leland Ave,casual,1953,36.59
+Drake Ave & Montrose Ave,casual,1943,36.18
+Milwaukee Ave & Fullerton Ave,casual,1935,14.21
+Hermitage Ave & Polk St,casual,1934,19.35
+Budlong Woods Library,casual,1924,41.64
+Elizabeth St & Fulton St,casual,1904,15.69
+Western Ave & Lunt Ave,casual,1863,46.73
+Cottage Grove Ave & 63rd St,casual,1839,59.12
+Ogden Ave & Roosevelt Rd,casual,1822,34.34
+Loomis St & Archer Ave,casual,1814,52.39
+Cottage Grove Ave & 43rd St,casual,1791,47.58
+Calumet Ave & 51st St,casual,1780,50.62
+Keystone Ave & Montrose Ave,casual,1774,49.97
+Fort Dearborn Dr & 31st St*,casual,1772,54.45
+Clinton St & Polk St,casual,1747,27.26
+Damen Ave & Wabansia Ave,casual,1731,17.0
+Kedzie Ave & Chicago Ave,casual,1728,56.69
+Prairie Ave & Garfield Blvd,casual,1722,42.74
+Racine Ave & 13th St,casual,1719,33.14
+Central St & Girard Ave,casual,1708,72.96
+Wells St & Institute Pl,casual,1694,15.14
+California Ave & 21st St,casual,1684,49.17
+Ashland Ave & Archer Ave,casual,1678,22.05
+Jeffery Blvd & 67th St,casual,1672,63.71
+Conservatory Dr & Lake St,casual,1669,76.94
+Kedzie Ave & Bryn Mawr Ave,casual,1654,43.39
+Dorchester Ave & 49th St,casual,1646,39.69
+W Armitage Ave & N Sheffield Ave,casual,1634,13.35
+Warren Park East,casual,1623,70.0
+Drake Ave & Addison St,casual,1619,22.76
+Wilton Ave & Diversey Pkwy*,casual,1593,18.13
+St. Louis Ave & Balmoral Ave,casual,1587,80.49
+Racine Ave & 35th St,casual,1565,41.16
+Milwaukee Ave & Cuyler Ave,casual,1555,64.54
+Leavitt St & Archer Ave,casual,1548,53.92
+Bernard St & Elston Ave,casual,1509,32.65
+State St & 29th St,casual,1437,64.47
+Wood St & Webster Ave,casual,1423,16.57
+Valli Produce - Evanston Plaza,casual,1423,40.53
+Wood St & 35th St,casual,1412,72.25
+Knox Ave & Montrose Ave,casual,1392,40.97
+Maplewood Ave & Peterson Ave,casual,1359,42.61
+California Ave & Francis Pl,casual,1359,23.04
+Elmwood Ave & Austin St,casual,1341,34.01
+Kedzie Ave & Lake St,casual,1335,201.77
+Lincoln Ave & Melrose St,casual,1322,17.49
+2112 W Peterson Ave,casual,1311,30.17
+California Ave & Lake St,casual,1305,40.38
+Western Ave & Howard St,casual,1297,27.26
+Oakley Ave & Touhy Ave,casual,1294,27.94
+Eberhart Ave & 61st St,casual,1286,55.76
+Malcolm X College Vaccination Site,casual,1282,76.25
+Dodge Ave & Church St,casual,1279,78.37
+Clark St & Touhy Ave,casual,1258,51.02
+Central Park Ave & Ogden Ave,casual,1256,141.71
+Jeffery Blvd & 71st St,casual,1252,113.88
+Dodge Ave & Mulford St,casual,1242,57.11
+Normal Ave & Archer Ave,casual,1228,32.53
+Archer (Damen) Ave & 37th St,casual,1217,62.77
+Washtenaw Ave & Ogden Ave,casual,1192,96.62
+Western Ave & 24th St,casual,1185,39.24
+Kildare Ave & Montrose Ave,casual,1175,52.74
+Stony Island Ave & 67th St,casual,1159,100.86
+Damen Ave & Coulter St,casual,1156,35.44
+South Shore Dr & 74th St,casual,1145,57.07
+Ridge Blvd & Touhy Ave,casual,1145,38.72
+Malcolm X College,casual,1140,39.48
+Rockwell St & Fletcher St,casual,1137,16.12
+Clark St & Jarvis Ave,casual,1127,30.25
+Halsted St & 37th St,casual,1123,32.02
+Lincolnwood Dr & Central St,casual,1110,116.61
+N Sheffield Ave & W Wellington Ave,casual,1091,12.28
+Throop (Loomis) St & Taylor St,casual,1087,40.8
+Stony Island Ave & 71st St,casual,1074,79.62
+DuSable Museum,casual,1056,39.59
+Pulaski Rd & Eddy St (Temp),casual,1050,38.25
+Stony Island Ave & 64th St,casual,1040,59.17
+Austin Blvd & Lake St,casual,1025,72.89
+Damen Ave & Pershing Rd,casual,995,57.17
+Drake Ave & Fullerton Ave,casual,973,70.79
+California Ave & 23rd Pl,casual,972,44.19
+Ridge Blvd & Howard St,casual,967,27.07
+Chicago Ave & Dempster St,casual,962,65.72
+Lincoln Ave & Byron St,casual,958,19.56
+Millard Ave & 26th St,casual,956,35.09
+Racine Ave & Fullerton Ave (Temp),casual,924,14.98
+Kilbourn Ave & Milwaukee Ave,casual,914,42.23
+Blackstone Ave & 59th St,casual,897,15.13
+Western Blvd & 48th Pl,casual,882,52.34
+Indiana Ave & 40th St,casual,881,83.3
+Fairfield Ave & Roosevelt Rd,casual,878,89.62
+Kedzie Ave & Roosevelt Rd,casual,862,123.47
+Kedzie Ave & 21st St,casual,845,72.03
+N Southport Ave & W Newport Ave,casual,838,13.69
+Bosworth Ave & Howard St,casual,820,45.77
+Elston Ave & George St,casual,812,14.71
+Kilbourn Ave & Irving Park Rd,casual,788,55.93
+Cornell Dr & Hayes Dr,casual,775,57.42
+N Carpenter St & W Lake St,casual,771,13.39
+Halsted St & 47th Pl,casual,754,27.4
+State St & 95th St,casual,747,33.36
+MLK Jr Dr & 63rd St,casual,745,102.66
+Rainbow Beach,casual,743,54.13
+Wolcott Ave & Fargo Ave,casual,734,50.97
+Central Park Ave & 24th St,casual,732,32.05
+Wentworth Ave & 24th St,casual,712,35.98
+Union Ave & Root St,casual,703,97.83
+MLK Jr Dr & 56th St,casual,702,72.43
+Halsted St & 18th St (Temp),casual,698,23.09
+Phillips Ave & 79th St,casual,692,72.86
+Princeton Ave & 47th St,casual,689,36.16
+Cottage Grove Ave & 67th St,casual,689,44.03
+Hoyne Ave & 47th St,casual,678,30.88
+Calumet Park,casual,657,79.71
+Woodlawn Ave & 58th St,casual,655,13.4
+State St & 79th St,casual,655,51.62
+Albany Ave & 26th St,casual,655,87.56
+Cottage Grove Ave & 83rd St,casual,647,128.17
+University Ave & 59th St,casual,643,15.47
+Austin Blvd & Chicago Ave,casual,642,62.72
+Stony Island Ave & 75th St,casual,641,50.74
+Big Marsh Park,casual,636,63.19
+Long & Irving Park,casual,634,19.92
+Dodge Ave & Main St,casual,633,36.87
+Yates Blvd & 75th St,casual,631,152.41
+Western Ave & Grace St,casual,620,15.5
+Troy St & Grace St,casual,609,14.03
+Damen Ave & 59th St,casual,608,47.96
+Austin Blvd & Madison St,casual,606,266.38
+Wabash Ave & 87th St,casual,601,77.38
+Sacramento Blvd & Franklin Blvd,casual,594,64.77
+Burnham Greenway & 112th St,casual,591,51.01
+Kedzie Ave & 24th St,casual,579,42.27
+Eastlake Ter & Howard St,casual,570,19.19
+Harlem & Irving Park,casual,568,14.43
+Francisco Ave & Montrose Ave,casual,566,14.53
+Marshfield Ave & 44th St,casual,561,30.17
+Kedzie Ave & 48th Pl,casual,561,8.04
+N Shore Channel Trail & Argyle St,casual,552,20.23
+Central Park Blvd & 5th Ave,casual,550,62.41
+Prospect Sq & 91st St,casual,549,72.76
+Central Ave & Chicago Ave,casual,535,56.71
+Princeton Ave & Garfield Blvd,casual,532,81.0
+Racine Ave & Garfield Blvd,casual,529,112.89
+Jeffery Blvd & 76th St,casual,526,99.09
+Sacramento Blvd & Addison St,casual,525,13.38
+Ashland Ave & McDowell Ave,casual,524,30.17
+Drexel Ave & 60th St,casual,521,13.38
+Noble St & Milwaukee Ave (Temp),casual,514,14.95
+Central Ave & Lake St,casual,512,65.0
+Chicago State University,casual,511,41.62
+Greenwood Ave & 97th St,casual,510,27.02
+Narragansett & Wrightwood,casual,507,21.63
+Elston Ave & Henderson St,casual,490,16.42
+Lawndale Ave & 111th St,casual,489,75.16
+Wentworth Ave & 63rd St,casual,488,36.05
+Burnham Greenway & 105th St,casual,484,55.3
+N Paulina St & Lincoln Ave,casual,483,13.87
+Greenwood Ave & 79th St,casual,482,153.64
+Western Ave & 111th St,casual,471,84.5
+Perry Ave & 69th St,casual,469,36.1
+Commercial Ave & 130th St,casual,456,30.31
+Campbell Ave & Augusta Blvd,casual,454,14.23
+State St & Pershing Rd,casual,447,47.92
+Pulaski Rd & Lake St,casual,439,104.15
+Kedzie Ave & George St,casual,438,15.29
+Western Ave & Gunnison St,casual,429,17.7
+Walden Pkwy & 100th St,casual,424,44.59
+Exchange Ave & 79th St,casual,422,180.35
+Central Ave & Harrison St,casual,417,189.52
+Ellis Ave & 83rd St,casual,415,158.0
+Vernon Ave & 75th St,casual,412,47.71
+Latrobe Ave & Chicago Ave,casual,408,136.83
+Ashland Ave & Pershing Rd,casual,405,36.18
+Western Ave & Berteau Ave,casual,404,13.45
+Commercial Ave & 83rd St,casual,403,104.33
+Vernon Ave & 79th St,casual,397,46.04
+Laramie Ave & Madison St,casual,393,94.37
+Cicero Ave & Quincy St,casual,392,260.53
+Cottage Grove Ave & 78th St,casual,391,88.21
+Wood St & Taylor St,casual,390,130.67
+Pulaski Rd & 51st St,casual,380,11.14
+Kedzie Ave & Harrison St,casual,380,188.64
+Hale Ave & 107th St,casual,378,34.92
+Elizabeth St & 92nd St,casual,378,117.05
+Pulaski Rd & Congress Pkwy,casual,376,144.43
+Ashland Ave & 50th St,casual,374,33.95
+Baltimore Ave & 87th St,casual,373,35.2
+Whipple/Irving Park,casual,367,15.69
+Cicero Ave & Lake St,casual,366,252.48
+Shields Ave & 43rd St,casual,355,74.69
+Halsted St & 51st St,casual,354,38.26
+Sayre & Diversey,casual,348,14.65
+Francisco Ave & Bloomingdale Ave,casual,344,15.57
+State St & 54th St,casual,341,44.35
+Karlov Ave & Madison St,casual,341,226.13
+Cottage Grove Ave & 71st St,casual,341,42.63
+Washtenaw Ave & Polk St,casual,338,13.2
+Kilbourn & Roscoe,casual,337,20.35
+Lincoln Ave & Balmoral Ave,casual,333,17.82
+Loomis Blvd & 84th St,casual,329,118.83
+Kilpatrick Ave & Parker Ave,casual,329,16.77
+Ashland Ave & Garfield Blvd,casual,329,89.06
+Western Ave & 104th St,casual,327,40.69
+Houston Ave & 92nd St,casual,324,149.97
+Eberhart Ave & 91st St,casual,319,218.13
+Stewart Ave & 63rd St,casual,318,64.94
+California Ave & 26th St,casual,316,34.85
+Seeley Ave & Garfield Blvd,casual,314,148.97
+Evans Ave & 75th St,casual,312,110.9
+Kedzie Ave & 110th St,casual,310,116.15
+Michigan Ave & 71st St,casual,308,79.2
+Central Ave & Madison St,casual,308,68.54
+Albany Ave & Belmont Ave,casual,301,15.54
+Marquette Ave & 89th St,casual,300,42.71
+Phillips Ave & 83rd St,casual,297,63.05
+Damen Ave & 51st St,casual,293,37.1
+Kostner Ave & Wrightwood Ave,casual,292,20.57
+Dauphin Ave & 87th St,casual,290,154.49
+Stony Island Ave & 90th St,casual,287,43.27
+Major Taylor Trail & 115th St,casual,286,46.32
+Halsted St & 63rd St,casual,286,62.93
+Stony Island Ave & South Chicago Ave,casual,283,74.18
+Rockwell St & Cermak Rd,casual,282,15.24
+Morgan St & Pershing Rd,casual,281,27.82
+Lamon Ave & Belmont Ave,casual,281,21.43
+Ashland Ave & 63rd St,casual,281,233.68
+Stony Island Ave & 82nd St,casual,280,186.95
+Eggleston Ave & 69th St,casual,278,93.07
+W Washington Blvd & N Peoria St,casual,275,14.06
+Cottage Grove Ave & 111th Pl,casual,274,36.23
+Lockwood Ave & Wrightwood Ave,casual,273,20.4
+Dauphin Ave & 103rd St,casual,273,49.3
+Vernon Ave & 107th St,casual,272,45.28
+Halsted St & 78th St,casual,269,49.57
+Indiana Ave & 103rd St,casual,268,92.29
+Ashland Ave & 78th St,casual,268,64.81
+Laramie Ave & Kinzie St,casual,267,58.42
+State St & 123rd St,casual,265,46.2
+Stewart Ave & 83rd St,casual,262,65.02
+Pulaski Rd & Eddy St,casual,261,33.83
+Lincoln Ave & Peterson Ave,casual,261,22.31
+Kostner Ave & Adams St,casual,261,71.58
+Campbell Ave & Irving Park Rd,casual,261,14.77
+Calumet Ave & 71st St,casual,261,281.75
+Lawler Ave & 50th St,casual,256,20.01
+Kedzie Ave & 57th St,casual,254,11.65
+Base - 2132 W Hubbard Warehouse,casual,252,7313.76
+Constance Ave & 95th St,casual,251,39.03
+Clyde Ave & 87th St,casual,249,144.12
+Homewood Ave & 115th St,casual,248,167.77
+Greenwood Ave & 91st St,casual,241,108.15
+Lavergne & Fullerton,casual,234,16.13
+Avenue O & 134th St,casual,230,62.6
+Vincennes Ave & 75th St,casual,228,92.98
+Bennett Ave & 79th St,casual,228,55.55
+Halsted St & 56th St,casual,227,161.25
+Oglesby Ave & 100th St,casual,226,64.1
+Rockwell St & Archer Ave,casual,224,15.7
+N Damen Ave & W Chicago Ave,casual,223,11.23
+Lawndale Ave & 30th St,casual,223,14.86
+Halsted St & 73rd St,casual,223,304.8
+Elizabeth St & 47th St,casual,223,37.54
+Kilbourn & Belden,casual,222,20.92
+Avenue O & 118th St,casual,222,64.36
+Halsted & 63rd - Kennedy-King Vaccination Site,casual,220,188.15
+Wentworth Ave & Cermak Rd (Temp),casual,219,46.8
+Halsted St & 96th St,casual,215,63.48
+Eggleston Ave & 92nd St,casual,215,29.47
+Cicero Ave & Flournoy St,casual,215,55.08
+Public Rack - Lowell Ave & Elston Ave,casual,214,11.74
+Kenton Ave & Madison St,casual,212,84.34
+Kenosha & Wellington,casual,211,19.04
+HUBBARD ST BIKE CHECKING (LBS-WH-TEST),casual,211,10191.9
+South Chicago Ave & 83rd St,casual,210,97.27
+Pulaski Rd & 21st St,casual,208,11.06
+May St & 69th St,casual,205,257.26
+Public Rack - Kostner Ave & Armitage Ave,casual,203,22.96
+Narragansett & Irving Park,casual,203,19.04
+East End Ave & 87th St,casual,200,164.85
+Public Rack - Milwaukee Ave & Diversey Ave,casual,199,12.87
+St Louis Ave & 59th St,casual,197,21.55
+Major Taylor Trail & 124th St,casual,197,54.83
+MTV Hubbard St,casual,195,13.01
+Komensky Ave & 31st St,casual,195,17.89
+Throop St & 52nd St,casual,194,40.72
+Summit Ave & 86th St,casual,193,70.09
+Meade Ave & Diversey Ave,casual,192,20.99
+Kostner Ave & Lake St,casual,192,152.36
+Public Rack - Washtenaw Ave & Superior St,casual,190,14.24
+Halsted St & 69th St,casual,186,279.25
+Francisco Ave & 47th St,casual,186,15.97
+Public Rack - Pulaski Rd & Armitage Ave,casual,182,20.0
+MLK Jr Dr & 83rd St,casual,181,65.43
+Ewing Ave & Burnham Greenway,casual,181,64.25
+Wabash Ave & 83rd St,casual,180,311.18
+Loomis St & 89th St,casual,180,36.3
+Kilpatrick Ave & Grand Ave,casual,180,19.62
+Torrence Ave & 106th St,casual,179,60.53
+Narragansett Ave & School St,casual,178,21.39
+Long Ave & Belmont Ave,casual,178,16.89
+Oak Park & Wellington,casual,174,25.5
+Francisco Ave & Chicago Ave,casual,171,15.48
+Ping Tom Park (East),casual,170,17.43
+Halsted St & 104th St,casual,169,48.05
+California Ave & Winona St,casual,169,11.45
+Halsted St & 111th St,casual,168,47.16
+Lamon Ave & Armitage Ave,casual,167,21.33
+Public Rack - California Ave & Cortez St,casual,166,14.49
+Michigan Ave & 114th St,casual,166,36.86
+Long Ave & Belden Ave,casual,166,18.59
+Central Ave & Parker Ave,casual,165,18.84
+Marshfield Ave & 59th St,casual,164,31.98
+Bradley Park,casual,163,53.03
+Ashland Ave & 74th St,casual,163,53.94
+Orange & Addison,casual,162,22.1
+Cicero Ave & Grace St,casual,162,13.39
+Central Ave & Roscoe St,casual,162,23.06
+Laramie Ave & Gladys Ave,casual,161,29.44
+Halsted St & 59th St,casual,161,105.57
+Woodlawn Ave & 75th St,casual,160,28.78
+Sacramento Ave & Pershing Rd,casual,160,17.0
+N Clark St & W Elm St,casual,160,15.04
+Rockwell St & 57th St,casual,159,12.55
+Hegewisch Metra Station,casual,159,80.73
+Western Ave & Ardmore Ave,casual,158,18.86
+Virginia Ave & Catalpa Ave,casual,156,18.86
+Ashland Ave & 66th St,casual,154,378.32
+Mason Ave & Belmont Ave,casual,152,19.13
+Shabbona Park,casual,150,21.9
+Public Rack - Milwaukee Ave & Haussen Ct,casual,150,11.84
+Wood St & Chicago Ave (*),casual,148,35.41
+Rhodes Ave & 71st St,casual,148,108.55
+Stony Island Ave & 63rd St,casual,147,37.03
+Racine Ave & 65th St,casual,147,119.71
+Racine Ave & 61st St,casual,147,88.09
+Komensky Ave & 55th St,casual,147,12.91
+Kedzie Ave & 52nd St,casual,147,13.83
+Public Rack - Monticello Ave & Belmont Ave,casual,146,15.54
+Eberhart Ave & 131st St,casual,144,62.84
+Fullerton & Monitor,casual,142,14.04
+State St & 76th St,casual,141,172.85
+Altgeld Gardens,casual,141,93.55
+Tripp Ave & 65th St,casual,140,22.37
+California & 16th St,casual,140,24.87
+St Louis Ave & Norman Bobbins Ave,casual,139,14.72
+Kenneth Ave & 50th St,casual,137,19.81
+Mulligan Ave & Wellington Ave,casual,136,19.74
+W 103rd St & S Avers Ave,casual,135,28.18
+Buckingham - Fountain,casual,135,43.16
+Public Rack - Christiana Ave & Belmont Ave,casual,132,10.96
+Yates Blvd & 93rd St,casual,129,104.25
+Western Ave & Lake St,casual,127,18.67
+Fairfield Ave & 44th St,casual,127,19.3
+Elizabeth St & 59th St,casual,126,55.29
+California Ave & Marquette Rd,casual,124,21.51
+Torrence Ave & 126th Pl,casual,123,17.33
+Vincennes Ave & 104th St,casual,122,39.21
+Kildare Ave & 26th St,casual,122,14.71
+Richmond St & Lincoln Ave,casual,121,17.72
+Doty Ave & 111th St,casual,121,44.03
+Central Park Ave & Ohio St,casual,121,17.37
+Ada St & 113th St,casual,121,41.24
+Kedzie Ave & 45th St,casual,120,16.48
+Archer Ave & 43rd St,casual,119,17.54
+Central Park Ave & Douglas Blvd,casual,118,21.88
+California Ave & 36th St,casual,118,24.11
+Buckingham Fountain (Columbus/Balbo),casual,118,45.15
+Homan Ave & 65th St,casual,116,17.75
+Albany Ave & 16th St,casual,116,25.04
+Washtenaw Ave & Peterson Ave,casual,115,22.41
+Public Rack - Hamlin Ave & Montrose Ave,casual,114,12.57
+Western Ave & 28th St,casual,113,31.69
+Wentworth Ave & 104th St,casual,112,41.11
+Smith Park (*),casual,112,34.6
+Streeter Dr/Grand Ave,casual,111,28.69
+Public Rack - Hamlin Ave & Fullerton Ave,casual,111,17.88
+Kildare Ave & 47th St,casual,111,11.6
+Artesian Ave & 55th St,casual,111,18.81
+Lamon Ave & Chicago Ave,casual,110,22.31
+Western & 28th - Velasquez Institute Vaccination Site,casual,109,34.95
+Central Park & Augusta Blvd,casual,109,21.99
+Racine Ave & Washington Blvd (*),casual,104,93.76
+Leavitt St & Belmont Ave (*),casual,104,33.1
+La Villita Park (Albany/30th),casual,103,19.34
+Francisco Ave & Hollywood Ave,casual,103,20.05
+Public Rack - Mozart Elementary School,casual,101,22.11
+Plainfield & Irving Park,casual,101,39.6
+Green St & Madison Ave*,casual,99,13.05
+Public Rack - Spaulding Ave & North Ave,casual,98,15.06
+Monticello Ave & Chicago Ave,casual,98,20.99
+Meade Ave & Addison St,casual,98,21.09
+Leavitt St & Division St (*),casual,98,26.11
+Oketo Ave & Addison St,casual,97,24.98
+Maryland Ave & 104th St,casual,97,16.23
+Harding Ave & 26th St,casual,95,14.46
+Public Rack - Cicero Ave & Wrightwood Ave,casual,94,14.02
+Carpenter St & 63rd St,casual,94,93.02
+Pulaski Rd & 60th St,casual,93,14.5
+Commercial Ave & 100th St,casual,92,64.53
+Richmond St & 59th St,casual,90,24.85
+Major Ave & Bloomingdale Ave,casual,90,22.12
+Menard Ave & Division St,casual,89,22.05
+Public Rack - Western Blvd & 49th St,casual,87,8.91
+Public Rack - Spaulding Ave & Evergreen Ave,casual,87,14.02
+Public Rack - Washtenaw Ave & Devon Ave,casual,84,18.7
+Public Rack - Woodlawn Ave & 63rd St N,casual,83,8.91
+Tripp Ave & 31st St,casual,82,20.53
+Springfield Ave & 47th St,casual,82,18.25
+Nordica & Medill,casual,82,31.0
+Public Rack - Kenton Ave & Palmer St,casual,81,10.98
+Maplewood Ave & 59th St,casual,81,18.07
+Lawndale Ave & 16th St,casual,81,20.76
+Leamington Ave & Hirsch St,casual,80,19.93
+Kostner Ave & Armitage Ave,casual,80,20.29
+Hamlin Ave & 62nd Pl,casual,80,15.99
+Public Rack - Rockwell Ave & Touhy Ave,casual,79,13.76
+Hoyne Ave & 34th St,casual,79,25.14
+Harlem Ave & Grace St,casual,79,29.39
+Public Rack - Lawndale Ave & Diversey Ave,casual,78,15.61
+Kostner Ave & 63rd St,casual,78,26.92
+Loomis St & Lexington St*,casual,77,18.73
+Spaulding Ave & 63rd St,casual,76,24.77
+Narragansett & McLean,casual,75,20.94
+Spaulding Ave & 16th St,casual,74,36.0
+Public Rack - Keystone Ave & North Ave,casual,74,17.73
+Campbell Ave & 51st St,casual,74,18.96
+McCormick Blvd & Devon Ave,casual,73,38.79
+Western Ave & Fillmore St (*),casual,72,35.5
+Sacramento Blvd & Fulton Ave,casual,72,17.09
+Sacramento Ave & 25th St,casual,72,14.63
+Albany Ave & Douglas Blvd,casual,72,31.73
+Roscoe & Harlem,casual,70,19.6
+Public Rack - Sacramento Ave & Devon Ave,casual,70,21.47
+Public Rack - Austin Ave & Wrightwood Ave,casual,70,8.22
+Midway Orange Line,casual,70,13.33
+Damen Ave & 74th St,casual,70,54.21
+Public Rack - Rockwell & Division,casual,68,12.54
+Hamlin Ave & Grand Ave,casual,68,17.05
+South Chicago Ave & Elliot Ave,casual,67,45.94
+Damen Ave & Walnut (Lake) St (*),casual,67,25.53
+Public Rack - Eli Whitney Public School,casual,66,11.77
+Public Rack - Milwaukee Ave & Higgins Ave,casual,65,13.12
+Homan Ave & Fillmore St,casual,65,19.38
+Washtenaw Ave & Madison St,casual,64,25.44
+Steelworkers Park,casual,64,25.15
+Ashland Ave & 69th St,casual,64,142.22
+Washtenaw Ave & Superior St,casual,63,17.31
+Public Rack - Jonathan Y Scammon Public School,casual,63,11.13
+Public Rack - Washington Park Ct & 51st St,casual,61,14.87
+Troy Ave & 27th St,casual,60,11.31
+Public Rack - Kedzie Ave & Argyle St,casual,60,15.32
+Public Rack - Hamlin Ave & Grand Ave,casual,58,24.04
+Lavergne Ave & 46th St,casual,58,34.94
+Bloomingdale Ave & Harlem Ave,casual,55,31.18
+Public Rack - Karlov Ave & Kamerling Ave,casual,54,29.21
+Kedzie Ave & 104th St,casual,54,28.6
+Pulaski & Ann Lurie Pl,casual,53,12.06
+Kildare Ave & Chicago Ave,casual,53,35.33
+Keeler Ave & Roosevelt Rd,casual,53,23.72
+Base - 2132 W Hubbard,casual,53,375.32
+Monticello Ave & Lawrence Ave,casual,52,24.52
+Long Ave & North Ave,casual,52,22.96
+Kildare Ave & Division St,casual,51,21.45
+Public Rack - Lawndale Ave & 23rd St,casual,50,9.86
+Public Rack - Harold Washington Park,casual,49,10.86
+Hyde Park Blvd & 55th St,casual,49,23.48
+Public Rack - Pulaski Rd & Fullerton Ave,casual,48,14.99
+Public Rack - Menard Ave & Dakin St - midblock,casual,48,15.4
+Campbell Ave & Montrose Ave (Temp),casual,48,18.35
+Racine Ave & 109th Pl,casual,47,10.13
+Public Rack - Milwaukee Ave & School St,casual,47,15.47
+North Ave & New England Ave,casual,47,24.54
+Kildare & Cermak,casual,47,29.44
+Public Rack - Keystone Ave & Irving Park Rd,casual,46,14.43
+Lavergne Ave & Division St,casual,46,39.1
+Kildare Ave & 55th St,casual,45,15.65
+Whipple St & Roosevelt Rd,casual,44,23.34
+Damen Ave & 33rd St,casual,44,19.73
+Augusta Blvd & Laramie Ave,casual,43,20.3
+Rockwell St & 63rd St,casual,42,19.45
+Public Rack - Lockwood Ave & Diversey Ave,casual,42,9.6
+Public Rack - 63rd Pl & Narraganssett Ave,casual,42,20.02
+Menard Ave & North Ave,casual,42,24.18
+Public Rack - Western Ave & Jarvis Ave,casual,41,8.64
+Public Rack - Western Ave & Devon Ave,casual,41,14.31
+Public Rack - Milwaukee Ave & Addison St,casual,41,13.31
+Public Rack - Midway Orange Line,casual,41,12.3
+Public Rack - Laramie Ave & Belmont Ave,casual,41,17.29
+Public Rack - California Ave & Ogden Ave,casual,41,28.43
+Public Rack - Avers Ave & Irving Park Rd,casual,41,17.48
+Western Blvd & 49th St,casual,40,9.74
+Robert Fulton Elementary School,casual,40,21.25
+Mozart Elementary School,casual,40,26.76
+Public Rack - Fullerton Ave & Narragansett Ave,casual,39,11.72
+Public Rack - Lorel Ave & Grand Ave,casual,37,11.85
+Mozart St & Jackson Blvd,casual,36,16.13
+Public Rack - Karlov Ave & Milwaukee Ave,casual,35,20.21
+Public Rack - Cicero Ave & Roscoe St,casual,35,11.91
+Public Rack - Champlain Ave & 65th St,casual,35,30.64
+Public Rack - Sawyer Ave & Lawrence Ave,casual,34,19.55
+Public Rack - Hyde Park Blvd & 55th St,casual,34,14.18
+Milwaukee Ave & Diversey Ave,casual,34,16.31
+Kedzie Ave & 61st Pl,casual,34,13.38
+Public Rack - Lake Shore Dr & Hayes Dr,casual,33,46.43
+Panama Ave & Grace St,casual,33,33.31
+Public Rack - Kilbourn Ave & Fullerton Ave,casual,32,14.21
+Public Rack - Kedvale Ave & Avondale Ave,casual,32,8.36
+Avenue L & 114th St,casual,32,27.05
+Public Rack - Tripp Ave & North Ave,casual,31,20.5
+Public Rack - St Louis Ave & Berteau Ave,casual,31,18.53
+Martin Luther King Dr & 111th St,casual,31,21.14
+Tripp Ave & 15th St,casual,30,19.33
+Springfield Ave & North Ave,casual,30,14.77
+Public Rack - Melvina Ave & Belmont Ave,casual,30,7.29
+Public Rack - Lockwood & Archer,casual,30,13.78
+Kenneth Ave & Lawrence Ave,casual,30,29.8
+Karlov Ave & Armitage Ave,casual,30,19.35
+Public Rack - Pulaski Rd & 44th St,casual,29,11.0
+Public Rack - Walden Pkwy & 103rd St,casual,28,9.85
+Public Rack - Racine Ave & 109th Pl,casual,28,16.93
+Public Rack - Kimball Ave & Carmen Ave,casual,28,17.1
+Public Rack - Kedzie Ave & Archer Ave,casual,28,10.88
+Troy St & Jackson Blvd,casual,27,16.46
+Public Rack - Spaulding Ave & Foster Ave,casual,27,16.52
+Public Rack - Laramie Ave & Warwick Ave,casual,27,15.27
+Public Rack - California Ave & Touhy Ave - NW,casual,27,16.83
+Public Rack - Western Ave & 96th St,casual,26,14.56
+Public Rack - Hyde Park Blvd & 53rd St,casual,26,20.04
+Public Rack - Cicero Ave & Cortland St - midblock,casual,26,10.02
+Public Rack - California Ave & Devon Ave - NW,casual,26,20.81
+S Aberdeen St & W 106th St,casual,25,21.4
+Public Rack - Wilbur Wright College South,casual,25,13.05
+Public Rack - Spaulding Ave & Bryn Mawr Ave,casual,25,19.07
+Public Rack - Normal Ave & 111th St,casual,25,14.38
+Public Rack - Cumberland & Catherine,casual,25,14.49
+Public Rack - Christiana Ave & Lawrence Ave,casual,25,15.9
+Public Rack - Avondale Ave & Addison St,casual,25,15.05
+Mayfield & Roosevelt Rd,casual,25,28.78
+Marquette Ave & 79th St,casual,25,14.79
+Sacramento Blvd & Polk St,casual,24,14.87
+Public Rack - State ST & 42nd St,casual,24,14.22
+Public Rack - Laramie Ave & Grand Ave,casual,24,14.21
+Harold Washington Park,casual,24,14.98
+Walden Pkwy & 103rd St,casual,23,16.17
+Public Rack - Kostner Ave & Diversey Ave,casual,23,20.73
+Public Rack - Jensen Park,casual,23,15.57
+Public Rack - Cicero Ave & Altgeld St,casual,23,8.12
+Public Rack - Chopin Park,casual,23,19.04
+Public Rack - Calumet Ave & 51st St,casual,23,6.96
+Lafayette Ave & 95th St,casual,23,11.53
+Woodlawn & 103rd - Olive Harvey Vaccination Site,casual,22,19.24
+Public Rack - Springfield Ave & Lawrence Ave,casual,22,24.54
+Public Rack - Laramie Ave & Fullerton Ave,casual,22,13.96
+Public Rack - Kildare Ave & Division St,casual,22,26.2
+Public Rack - Avers Ave & Ogden Ave,casual,22,14.35
+Kedzie Ave & 54th St - SE,casual,22,9.53
+Hyde Park Blvd & 53rd St,casual,22,22.85
+Damen Ave/Coulter St,casual,22,19.32
+Western Ave & 62nd St,casual,21,21.75
+S Wentworth Ave & W 111th St,casual,21,22.82
+Public Rack - Narragansett Ave & Fullerton Ave,casual,21,14.91
+Public Rack - Martin Luther King Dr & 44th St,casual,21,17.47
+Public Rack - Drake Ave & Leland Ave,casual,21,25.82
+Public Rack - Campbell Ave & Pratt Blvd,casual,21,20.02
+Public Rack - California Ave & Devon Ave - NE,casual,21,29.8
+Public Rack - Minuteman Park,casual,20,19.88
+Public Rack - McCormick Blvd & Devon Ave,casual,20,27.06
+Public Rack - Kedzie Ave & 58th St,casual,20,10.07
+Public Rack - Cicero Ave & Wellington Ave,casual,20,26.17
+Newcastle Ave & Belden Ave,casual,20,22.03
+Milwaukee Ave & Haussen Ct,casual,20,17.76
+Lavergne Ave & Fullerton Ave,casual,20,20.04
+Indiana Ave & 133rd St,casual,20,29.11
+Western Ave & Jarvis Ave,casual,19,11.54
+Public Rack - Nordica & Archer,casual,19,10.39
+Public Rack - Milwaukee Ave & Kennedy Expy,casual,19,24.77
+Public Rack - Avers & Lawrence,casual,19,10.66
+Kimbark Ave & 67th St,casual,19,17.37
+Karlov Ave & Lawrence Ave,casual,19,27.94
+Pulaski Rd & 44th St,casual,18,21.51
+Pulaski & 52nd,casual,18,16.61
+Public Rack - Talman Ave & Pershing Rd,casual,18,9.35
+Public Rack - Lotus Ave & Lawrence Ave,casual,18,22.94
+Public Rack - Lavergne & Lawrence,casual,18,18.37
+Public Rack - Komensky Ave & 26th St,casual,18,9.59
+Public Rack - Kimball & Ardmore,casual,18,11.42
+Public Rack - Central Ave & George St,casual,18,13.81
+Public Rack - Austin Ave & Roscoe St,casual,18,15.69
+Kedzie Ave & 58th St,casual,18,14.49
+California Ave & Granville Ave,casual,18,21.48
+California Ave & 71st St,casual,18,19.74
+Pulaski Rd & Fullerton Ave,casual,17,16.2
+Public Rack - Komensky Ave & 63rd St,casual,17,11.51
+Public Rack - Kedzie Ave & 61st Pl E,casual,17,8.84
+Public Rack - Greenwood Ave & Lake Park Ave,casual,17,21.99
+Public Rack - California Ave & Marquette Rd,casual,17,11.93
+Public Rack - 61st St & Melvina Ave,casual,17,11.68
+Parkside Ave & Armitage Ave,casual,17,22.95
+Kilbourn Ave & Roscoe St,casual,17,17.62
+Kedzie Ave & 66th Pl,casual,17,14.81
+Public Rack - Wood St & 103rd St,casual,16,19.5
+Public Rack - Sacramento Ave & Greenleaf Ave,casual,16,26.04
+Public Rack - Grand Ave & North Ave,casual,16,14.05
+Public Rack - Elston Ave & Kenneth Ave,casual,16,25.76
+Public Rack - Avers & Granville,casual,16,27.09
+Public Rack - 56th St & Mulligan Ave,casual,16,14.88
+Olive Harvey College,casual,16,79.03
+N Narragansett Ave & Grand Ave,casual,16,14.98
+Lowell Ave & Elston Ave,casual,16,17.2
+Jonathan Y Scammon Public School,casual,16,11.77
+Public Rack - Western & 83rd,casual,15,14.43
+Public Rack - Pulaski & 52nd,casual,15,12.42
+Public Rack - Prairie Ave & 47th St,casual,15,8.24
+Public Rack - N. Oakview and W. Gregory St,casual,15,27.5
+Public Rack - Milwaukee Ave & Culyer Ave,casual,15,26.9
+Public Rack - Menard Ave & Grand Ave,casual,15,13.44
+Public Rack - Linder Ave & Belmont Ave,casual,15,16.16
+Public Rack - Kimball Ave & Lawrence Ave,casual,15,14.43
+Public Rack - Kedzie Ave & 61st Pl W,casual,15,12.64
+Public Rack - Karlov Ave & Lawrence Ave,casual,15,15.83
+Public Rack - Hoyne Ave & 110th Pl,casual,15,12.3
+Public Rack - Bryn Mawr Ave & Spaulding Ave,casual,15,21.04
+Wood St & 103rd St,casual,14,16.58
+WATSON TESTING - DIVVY,casual,14,1.7
+Spaulding Ave & Evergreen Ave,casual,14,9.74
+Pulaski Rd & Armitage Ave,casual,14,16.1
+Public Rack - Woodlawn Ave & 63rd St - SE,casual,14,7.72
+Public Rack - South Shore Dr & 71st St,casual,14,24.45
+Public Rack - S Menard & W 63rd,casual,14,19.83
+Public Rack - Racine Ave & 74th St,casual,14,32.77
+Public Rack - N Narragansett Ave & Grand Ave,casual,14,18.6
+Public Rack - Leamington & Elston,casual,14,22.33
+Public Rack - Kedzie Ave & Chicago Ave,casual,14,25.12
+Public Rack - Foster Ave & Drake Ave,casual,14,33.43
+Monticello Ave & Belmont Ave,casual,14,16.23
+Leavitt St/North Ave,casual,14,8.84
+Kedzie Ave & 63rd St,casual,14,17.74
+Springfield Ave & 63rd St,casual,13,13.85
+Public Rack - Winona St & Elston Ave,casual,13,20.72
+Public Rack - Western Ave & 47th Pl,casual,13,16.83
+Public Rack - S. New England/ W. 65th,casual,13,16.74
+Public Rack - Pulaski & Rosemont,casual,13,26.77
+Public Rack - Oketo Ave & Belmont Ave,casual,13,19.45
+Public Rack - Mobile Ave & Archer Ave,casual,13,12.64
+Public Rack - Lafayette Ave & 95th St,casual,13,11.29
+Public Rack - Kedzie Ave & 54th St - SE,casual,13,7.96
+Public Rack - Irving Park Rd & Leclaire Ave,casual,13,22.29
+Public Rack - Hiawatha & Mendota,casual,13,44.13
+Public Rack - Hamilton Ave & 95th St,casual,13,17.22
+Public Rack - Avers Ave & Archer Ave,casual,13,13.96
+Milwaukee Ave & Addison St,casual,13,12.78
+Kenosha Ave & Wellington Ave,casual,13,39.42
+Kedzie Ave & Redfield Dr,casual,13,30.78
+Divvy Valet - Oakwood Beach,casual,13,27.32
+Christiana Ave & Belmont Ave,casual,13,8.31
+Christiana Ave & Archer Ave,casual,13,18.93
+Christiana Ave & 55th St,casual,13,6.81
+Spaulding Ave & North Ave,casual,12,14.42
+Racine Ave & 76th,casual,12,24.57
+Public Rack - Stewart Ave & 123rd St,casual,12,17.37
+Public Rack - Neva Ave & Grand Ave,casual,12,35.11
+Public Rack - Maplewood Ave & 47th St,casual,12,16.3
+Public Rack - Kildare Ave & North Ave,casual,12,26.29
+Public Rack - Columbus & 79th,casual,12,15.94
+Public Rack - 532 E 43rd St,casual,12,10.91
+Keystone Ave & North Ave,casual,12,14.9
+Kedzie Ave & Archer Ave,casual,12,13.32
+Kedzie Ave & 24th St (Temp),casual,12,28.17
+Hamlin Ave & Fullerton Ave,casual,12,18.41
+Avers Ave & Archer Ave,casual,12,16.44
+Public Rack - Richard Daley College,casual,11,17.64
+Public Rack - Natoma Ave & 61st St,casual,11,8.24
+Public Rack - Nagel & Higgins,casual,11,14.84
+Public Rack - Marshfield Ave & 45th St,casual,11,7.67
+Public Rack - Kedzie Ave & 64th St - SW,casual,11,14.4
+Public Rack - Irving Park Rd & Austin Ave,casual,11,23.67
+Public Rack - Harvard Ave & 119th St,casual,11,7.94
+Public Rack - Hamlin Ave & Chicago Ave,casual,11,18.81
+Public Rack - Colfax Ave & 83rd St,casual,11,5.13
+Public Rack - Cicero Ave & North Ave,casual,11,23.39
+Public Rack - Chase Ave & Touhy Ave - NE,casual,11,18.05
+Public Rack - Ave N & 106th St,casual,11,15.44
+Pubic Rack - Pulaski Rd & 41st,casual,11,7.17
+Neva Ave & Grand Ave,casual,11,22.78
+Kolin Ave & Archer Ave,casual,11,9.21
+Kedzie Ave & 64th St - SW,casual,11,19.65
+Kedzie Ave & 54th St - SW,casual,11,9.72
+Greenwood Ave & Lake Park Ave,casual,11,47.53
+Wood St & 47th St,casual,10,15.96
+Western Ave & 92nd Pl,casual,10,14.62
+Western Ave & 79th St,casual,10,35.1
+Western Ave & 111th St - NW,casual,10,15.88
+Torrence Ave  & 106th St,casual,10,14.64
+Springfield Ave & 71st St,casual,10,36.15
+S Michigan Ave & E 118th St,casual,10,17.0
+Public Rack - Zapata Academy,casual,10,6.59
+Public Rack - Wood St & 47th St,casual,10,15.35
+Public Rack - St Louis & Lincoln,casual,10,16.44
+Public Rack - Sawyer Ave & Bryn Mawr Ave - SW,casual,10,15.33
+Public Rack - Nagle Ave & Belmont Ave,casual,10,24.23
+Public Rack - Lawndale Ave & 63rd St,casual,10,22.14
+Public Rack - Kostner Ave & North Ave,casual,10,15.11
+Public Rack - Homan Ave & 26th St,casual,10,11.87
+Public Rack - Hamlin Ave & Madison St,casual,10,15.57
+Public Rack - Haft Ave & Milwaukee Ave,casual,10,28.31
+Public Rack - Francisco Ave & Touhy Ave,casual,10,25.07
+Public Rack - Ewing Ave & 107th St,casual,10,12.46
+Public Rack - Central Ave & North Ave,casual,10,22.24
+Public Rack - California & 71st,casual,10,18.43
+Public Rack - 4810 Keeler Ave,casual,10,12.78
+Prairie Ave & 47th St - midblock,casual,10,20.04
+Laramie Ave & Fullerton Ave,casual,10,25.68
+Kedvale Ave & Avondale Ave,casual,10,11.19
+Homewood Ave & Monterey Ave,casual,10,12.76
+Eli Whitney Public School,casual,10,12.48
+Cicero Ave & Wrightwood Ave,casual,10,16.43
+California Ave & 29th St,casual,10,15.87
+63rd & Western Ave - north corner,casual,10,10.52
+Western Ave & 100th St,casual,9,11.03
+Rockwell & 111th St,casual,9,14.75
+Public Rack - Winchester Ave & 87th St,casual,9,25.57
+Public Rack - Western & 79th,casual,9,6.94
+Public Rack - Ozman & Talcott,casual,9,18.45
+Public Rack - Milwaukee Ave & Sunnyside Ave,casual,9,7.62
+Public Rack - Milwaukee Ave & Pensacola Ave,casual,9,10.8
+Public Rack - Meade Ave & Archer Ave,casual,9,9.36
+Public Rack - Marquette Rd & 67th St,casual,9,16.93
+Public Rack - Laramine Ave & Winnemac Ave,casual,9,37.48
+Public Rack - Langley Ave & Oakwood Blvd,casual,9,26.21
+Public Rack - Kostner Ave & Wrightwood Ave,casual,9,20.4
+Public Rack - Kildare Ave & Washignton Blvd,casual,9,17.55
+Public Rack - Kedzie Ave & 83rd St,casual,9,52.14
+Public Rack - Kedzie Ave & 63rd St,casual,9,10.29
+Public Rack - Kedzie & 73rd,casual,9,9.44
+Public Rack - Harding Ave & 47th St,casual,9,20.64
+Public Rack - Christiana Ave & Bryn Mawr Ave,casual,9,14.12
+Public Rack - Central Ave & Pensacola Ave,casual,9,17.43
+Public Rack - Central Ave & Lawrence Ave,casual,9,30.86
+Kedzie Ave & 73rd St,casual,9,16.59
+Albany Ave & 63rd St,casual,9,21.95
+Western Ave & 118th St,casual,8,26.94
+Western Ave & 106th St - East,casual,8,9.27
+Strohacker Park,casual,8,13.96
+Pulaski Rd & 41st,casual,8,9.67
+Public Rack - Woodlawn Ave & 63rd St S,casual,8,16.2
+Public Rack - Western Ave & 118th St,casual,8,10.38
+Public Rack - Western Ave & 110th St,casual,8,16.15
+Public Rack - Throop St & 58th St,casual,8,14.12
+Public Rack - Springfield & 71st,casual,8,20.76
+Public Rack - Rutherford Ave & Belmont Ave,casual,8,15.62
+Public Rack - Pulaski Rd & Roosevelt Rd,casual,8,9.31
+Public Rack - Parkside & Archer,casual,8,17.31
+Public Rack - Olmstead Ave & Oliphant Ave,casual,8,17.44
+Public Rack - Nashotah & Northwest Hwy,casual,8,21.56
+Public Rack - Michele Clark Magnet High School,casual,8,20.06
+Public Rack - Melvina & Foster,casual,8,14.91
+Public Rack - Leclaire Ave & Division St,casual,8,7.32
+Public Rack - Kedzie Ave & Arthington St,casual,8,11.67
+Public Rack - Kedvale Ave & Addison St,casual,8,9.51
+Public Rack - Karlov Ave & 26th St,casual,8,18.46
+Public Rack - Hiawatha Park,casual,8,26.24
+Public Rack - Halsted St & 111th St,casual,8,13.67
+Public Rack - Eberhart Ave & 61st St,casual,8,14.07
+Public Rack - Delphina & Foster,casual,8,22.97
+Public Rack - Cicero Ave & Belle Plaine Ave,casual,8,12.99
+Public Rack - Austin Ave & Wellington Ave,casual,8,11.91
+Public Rack - Austin & 62nd,casual,8,40.92
+Public Rack - Ashland Ave & 91st St,casual,8,15.59
+Komensky Ave & 59th St,casual,8,14.15
+Kenton Ave & Palmer St,casual,8,13.54
+Karlov Ave & Kamerling Ave,casual,8,23.46
+Bissell St & Armitage Ave - Charging,casual,8,7.16
+Bell Ave & 95th St,casual,8,23.22
+Western Ave & 111th St - SW,casual,7,11.25
+St. Louis & 71st St,casual,7,17.53
+Sacramento Ave & Greenleaf Ave,casual,7,24.7
+Public Rack - Springfield & 79th,casual,7,22.26
+Public Rack - Prairie Ave & Garfield Blvd,casual,7,22.75
+Public Rack - Milwaukee Ave & Catalpa Ave,casual,7,9.9
+Public Rack - Melvina Ave & Montrose Ave,casual,7,19.62
+Public Rack - Leader & Caldwell,casual,7,40.69
+Public Rack - Kostner & 83rd,casual,7,32.89
+Public Rack - King Dr & 115th St,casual,7,5.52
+Public Rack - Kilpatrick & Elston,casual,7,21.1
+Public Rack - Kenneth Ave & 63rd St E,casual,7,40.25
+Public Rack - Kedzie Ave & 60th St,casual,7,20.67
+Public Rack - Irving Park Rd & Parkside Ave,casual,7,13.21
+Public Rack - Imlay & Milwaukee,casual,7,25.11
+Public Rack - Homan Ave & 62nd Pl,casual,7,23.2
+Public Rack - Forrestville Ave & 47th St,casual,7,8.27
+Public Rack - Ford City Mall,casual,7,16.55
+Public Rack - Christiana Ave & Archer Ave,casual,7,4.59
+Public Rack - Central Park Ave & Ogden Ave,casual,7,7.15
+Public Rack - Central Park & Bryn Mawr,casual,7,18.2
+Public Rack - Central & Prescott,casual,7,47.76
+Public Rack - Baltimore Ave & 133rd St,casual,7,18.84
+Public Rack - Austin & Higgins,casual,7,12.8
+Public Rack - Albany Ave & 63rd St,casual,7,7.52
+Public Rack - 111th St - Morgan Park Metra,casual,7,14.73
+Lawndale Ave & Diversey Ave,casual,7,14.54
+Hoyne Ave & 110th Pl,casual,7,9.25
+Hamlin Ave & Montrose Ave,casual,7,12.16
+DIVVY CASSETTE REPAIR MOBILE STATION,casual,7,25.95
+Cicero Ave & Roscoe St,casual,7,16.07
+Ashland Ave & 73rd St,casual,7,57.58
+Archer Park,casual,7,13.35
+Ada St & 79th St,casual,7,16.7
+Abbott Park,casual,7,4.9
+Western Ave & 105th St,casual,6,14.09
+St Louis Ave & Berteau Ave,casual,6,18.16
+Sacramento Ave & Devon Ave,casual,6,39.84
+Pulaski Rd & 51st Rd,casual,6,8.24
+Public Rack - Western Ave & 105th St,casual,6,6.19
+Public Rack - Western Ave & 100th St,casual,6,11.33
+Public Rack - Stony Island & 87th St,casual,6,20.28
+Public Rack - Sayre Ave & 59th St,casual,6,17.87
+Public Rack - Pullman - Walmart,casual,6,11.62
+Public Rack - Penn Elementary School / KIPP Ascend Middle School,casual,6,34.79
+Public Rack - Newland Ave & Diversey Ave,casual,6,10.56
+Public Rack - Neva & Foster,casual,6,8.74
+Public Rack - Mulligan Ave & 56th St,casual,6,13.12
+Public Rack - Milwaukee Ave & Leland Ave,casual,6,14.36
+Public Rack - Milwaukee Ave & Lawrence Ave,casual,6,9.04
+Public Rack - Menard Ave & Belmont Ave,casual,6,9.79
+Public Rack - Linder & 51st,casual,6,15.35
+Public Rack - Legler Regional Library,casual,6,18.41
+Public Rack - Lawndale & 63rd St,casual,6,22.69
+Public Rack - Langley Ave & 49th St,casual,6,13.97
+Public Rack - Kostner & Peterson,casual,6,12.85
+Public Rack - Kinzua Ave & Devon Ave,casual,6,89.92
+Public Rack - Homan Ave & Roosevelt,casual,6,16.59
+Public Rack - Hollywood Park,casual,6,21.84
+Public Rack - Holbrook St & Milwaukee Ave,casual,6,56.32
+Public Rack - Hiawatha Ave & Minnehaha Ave,casual,6,30.19
+Public Rack - Division St & Christiana Ave,casual,6,10.18
+Public Rack - Damen Ave & 47th St,casual,6,6.25
+Public Rack - Chase Ave & Touhy Ave - NW,casual,6,12.58
+Public Rack - Bernard St & Foster Ave,casual,6,10.29
+Public Rack - Ashland Ave & 83rd St,casual,6,16.61
+Public Rack - Ashland Ave & 45th St,casual,6,4.94
+Public Rack - Abbott Park,casual,6,15.43
+Public Rack - 10557 S Western Ave,casual,6,15.55
+N Shore Channel Trail & Argyle Ave,casual,6,14.82
+Mt Greenwood Library - South,casual,6,20.35
+Milwaukee Ave & School St,casual,6,18.09
+Kedzie Ave & Pershing Rd,casual,6,12.94
+Justine St & 87th St,casual,6,16.2
+Jeffery Blvd & 91st St,casual,6,48.71
+Hastings LWS,casual,6,11.14
+Central Ave & Corcoran Pl,casual,6,39.52
+California Ave & Pershing Rd,casual,6,32.73
+Artesian Ave & 71st St,casual,6,19.03
+Throop St & 58th St,casual,5,81.25
+Stewart Ave & 63rd St (*),casual,5,57.39
+Rockwell Ave & Touhy Ave,casual,5,22.26
+Pullman - Walmart,casual,5,22.28
+Pullman - Ross Dress for Less,casual,5,12.19
+Public Rack - Woodlawn Ave & 63rd St - NE,casual,5,8.05
+Public Rack - Whipple St & 63rd St,casual,5,10.32
+Public Rack - Troy & 71st,casual,5,16.15
+Public Rack - Sawyer Ave & Bryn Mawr Ave - SE,casual,5,12.36
+Public Rack - Pullman - Planet Fitness,casual,5,11.72
+Public Rack - Pulaski Rd & Lake St,casual,5,13.83
+Public Rack - Pulaski Rd & 15th St,casual,5,7.61
+Public Rack - Pratt Ave & Odell Ave,casual,5,25.85
+Public Rack - Prairie Ave & Garfield Blvd N,casual,5,23.83
+Public Rack - Peterson Park,casual,5,33.86
+Public Rack - Perry Ave & 108th Pl,casual,5,42.22
+Public Rack - Parkside & 63rd,casual,5,15.34
+Public Rack - Overhill Ave & Touhy Ave,casual,5,10.72
+Public Rack - Norwood Park Station,casual,5,32.94
+Public Rack - Newcastle Ave & Belmont Ave,casual,5,19.16
+Public Rack - Monticello & Lawrence,casual,5,13.52
+Public Rack - Michigan Ave & 96th St,casual,5,3.18
+Public Rack - Mango & Higgins,casual,5,21.77
+Public Rack - Mackinaw Ave & 85th St,casual,5,13.0
+Public Rack - Mackinaw Ave & 108th St,casual,5,11.99
+Public Rack - Linder & Elston,casual,5,23.69
+Public Rack - Lawrence Ave & Kimball Ave,casual,5,9.78
+Public Rack - Komensky Ave & 31st St,casual,5,11.62
+Public Rack - Kenton & Lawrence,casual,5,17.94
+Public Rack - Kedzie Ave & Pershing Rd,casual,5,27.31
+Public Rack - Kedzie & 103rd St - W,casual,5,20.11
+Public Rack - Keating & Peterson,casual,5,16.54
+Public Rack - Irving Park Rd & Menard Ave,casual,5,20.58
+Public Rack - Homan & 79th,casual,5,12.51
+Public Rack - Harlem & Palatine,casual,5,22.49
+Public Rack - Fullerton Ave & Lavergne Ave,casual,5,10.03
+Public Rack - Eggleston Ave & 115th St,casual,5,16.48
+Public Rack - Christiana & Lincoln,casual,5,39.38
+Public Rack - 63rd St and Nagle Ave,casual,5,13.32
+Mackinaw Ave & 106th St,casual,5,7.13
+Laramie Ave & Grand Ave,casual,5,12.11
+Lafayette Ave & 119th St,casual,5,17.46
+Kostner Ave & North Ave,casual,5,17.02
+Keystone Ave & Irving Park Rd,casual,5,11.59
+Kenneth Ave & 63rd St,casual,5,15.12
+Jeffrey Blvd & 71st St,casual,5,17.95
+Homan Ave & 111th St,casual,5,8.4
+Hiawatha Park,casual,5,23.3
+Harvard Ave & 103rd St,casual,5,27.67
+Damen Ave & 87th St,casual,5,23.86
+California Ave & Devon Ave - NW,casual,5,28.16
+Buffalo Ave & 89th St,casual,5,18.15
+Yates Blvd & Exchange Ave,casual,4,10.77
+Winchester Ave & 87th St,casual,4,42.61
+Washtenaw Ave & 63rd St,casual,4,19.11
+Wallace St & 112 St,casual,4,28.23
+Talman Ave & 51st St - midblock,casual,4,7.86
+State St & 47th st,casual,4,33.1
+Spaulding Ave & Bryn Mawr Ave,casual,4,13.07
+Racine Ave & 74th St,casual,4,23.67
+Public Rack - Western Ave & 98th St,casual,4,28.79
+Public Rack - Western Ave & 92nd Pl,casual,4,18.0
+Public Rack - Western Ave & 107th St,casual,4,16.58
+Public Rack - Western Ave & 107th Pl,casual,4,8.42
+Public Rack - Western Ave & 104th St - West,casual,4,12.25
+Public Rack - Vincennes Ave & 95th St,casual,4,21.3
+Public Rack - Touhy Ave & Oconto Ave,casual,4,18.7
+Public Rack - Torrence Ave  & 106th St,casual,4,9.97
+Public Rack - Talman Ave & 51st St,casual,4,11.65
+Public Rack - Sayer & Northwest Hwy,casual,4,15.89
+Public Rack - Sacramento & 71st,casual,4,38.57
+Public Rack - Robert Fulton Elementary School,casual,4,24.29
+Public Rack - Pulaski Rd & Grenshaw St,casual,4,18.67
+Public Rack - Pulaski Rd & 83rd St,casual,4,18.83
+Public Rack - Pulaski Rd & 65th St,casual,4,13.27
+Public Rack - Pulaski Rd & 51st Rd,casual,4,10.71
+Public Rack - Pulaski Rd & 41st,casual,4,7.97
+Public Rack - Parkside & Elston,casual,4,19.05
+Public Rack - Panama Ave & Forest Preserve Ave,casual,4,26.48
+Public Rack - Ottowa Ave & Touhy Ave,casual,4,13.11
+Public Rack - Northwest Hwy & Bryn Mawr,casual,4,8.82
+Public Rack - Nordica Ave & Addison St,casual,4,14.01
+Public Rack - Newcastle Ave & Belden Ave,casual,4,9.02
+Public Rack - Natoma Ave & Bryn Mawr Ave,casual,4,15.61
+Public Rack - Minnehaha Ave & Devon Ave,casual,4,8.45
+Public Rack - Milwaukee Ave & Waveland Ave,casual,4,15.68
+Public Rack - Michigan Ave & 107th St,casual,4,25.96
+Public Rack - Lynch & Elston,casual,4,55.77
+Public Rack - Linder Ave & Archer Ave,casual,4,9.97
+Public Rack - Linder Ave & 64th Pl,casual,4,18.36
+Public Rack - Lawndale Ave & Polk St,casual,4,22.11
+Public Rack - Latrobe Ave & Lake St,casual,4,13.96
+Public Rack - La Moyne Ave and Leamington Ave,casual,4,14.32
+Public Rack - Kostner Ave & Lake St,casual,4,32.98
+Public Rack - Kingston Ave & 75th St,casual,4,35.68
+Public Rack - Kimbark Ave & 67th St,casual,4,9.7
+Public Rack - Kenneth & Carmen,casual,4,17.43
+Public Rack - Keeler Ave & 55th St,casual,4,7.03
+Public Rack - Kedzie Ave & 62nd Pl,casual,4,9.81
+Public Rack - Kedzie Ave & 54th St - SW,casual,4,16.48
+Public Rack - Kedvale Ave & Peterson Ave,casual,4,27.25
+Public Rack - Kedvale Ave & 26th St,casual,4,19.03
+Public Rack - Jeffrey Blvd & 71st St,casual,4,11.75
+Public Rack - Hoyne Ave & 51st St,casual,4,5.03
+Public Rack - Homan & 77th,casual,4,17.99
+Public Rack - Garfield Park Conservatory,casual,4,25.2
+Public Rack - Exchange Ave & 73rd Pl,casual,4,15.8
+Public Rack - Ewing Ave & 106th St,casual,4,16.12
+Public Rack - Ewing Ave & 105th St,casual,4,23.11
+Public Rack - Damen & 81st,casual,4,34.18
+Public Rack - Cornell Ave & 87th Pl,casual,4,14.48
+Public Rack - Cicero & Rosemont,casual,4,34.12
+Public Rack - Brooks Park,casual,4,10.78
+Public Rack - Austin Blvd & North Ave,casual,4,25.53
+Public Rack - Ashland Ave & 76th St,casual,4,31.27
+Public Rack - Artesian & 71st,casual,4,13.18
+Public Rack - 82nd st & Kedzie Ave,casual,4,13.02
+New England Ave & Grace St,casual,4,45.56
+Nagle Ave & Belmont Ave,casual,4,24.05
+Kildare Ave & 63rd St,casual,4,17.6
+Kilbourn Ave & Fullerton Ave,casual,4,10.95
+Harvard Ave & 119th St,casual,4,21.44
+Emerald Ave & 43rd St,casual,4,18.34
+Cottage Grove Ave & 98th St,casual,4,12.7
+Cottage Grove Ave & 87th St,casual,4,15.82
+Cottage Grove & 86th St,casual,4,6.08
+Commercial Ave & 89th St,casual,4,44.1
+Cicero Ave & Wellington Ave,casual,4,13.95
+Cicero Ave & Roscoe Ave,casual,4,8.22
+Cicero Ave & North Ave,casual,4,22.44
+Central Ave & Congress Pkwy,casual,4,19.39
+Calumet Ave & Garfield Blvd,casual,4,9.58
+California Ave & Touhy Ave - NW,casual,4,12.4
+California Ave & Devon Ave - NE,casual,4,33.13
+Avenue J & 106th St,casual,4,61.19
+Austin Branch Chicago Public Library,casual,4,8.56
+63rd & Western Ave - south corner,casual,4,44.58
+532 E 43rd St,casual,4,9.56
+Wilton Ave & Diversey Pkwy - Charging,casual,3,4.91
+Western Ave & 104th St - East,casual,3,14.06
+Wentworth Ave & 103rd St,casual,3,29.04
+Walden Pkwy & 99th St,casual,3,21.46
+WEST CHI-WATSON,casual,3,39.27
+Trumbull Ave & 111th St,casual,3,9.16
+Stewart Ave & 123rd St,casual,3,21.6
+Rutherford Ave & Belmont Ave,casual,3,12.66
+Pullman Community Center,casual,3,23.98
+Pulaski Rd & 40th St,casual,3,24.63
+Public Rack - Western Ave & 79th St,casual,3,11.57
+Public Rack - Western Ave & 106th St - West,casual,3,21.04
+Public Rack - Strohacker Park,casual,3,20.46
+Public Rack - St Louis Ave & Flournoy St,casual,3,63.52
+Public Rack - Sawyer Ave & Chicago Ave,casual,3,26.83
+Public Rack - S. Kilpatrick and W. 79th,casual,3,34.33
+Public Rack - Pullman - Ross Dress for Less,casual,3,15.91
+Public Rack - Pulaski Rd & Stevens Ave,casual,3,29.73
+Public Rack - Prairie Ave & Garfield Blvd S,casual,3,24.91
+Public Rack - Piotrowski Park,casual,3,22.26
+Public Rack - Peterson Ave & Milwaukee Ave,casual,3,35.11
+Public Rack - Peterson Ave & Drake Ave,casual,3,18.53
+Public Rack - Peterson Ave & Bernard Ave,casual,3,13.54
+Public Rack - Percy Julian HS,casual,3,3.97
+Public Rack - Paxton Ave & 79th St,casual,3,15.65
+Public Rack - Oketo & Talcott,casual,3,37.23
+Public Rack - Northwest Hwy & Neva Ave,casual,3,14.49
+Public Rack - Normandy Ave & Archer Ave,casual,3,12.37
+Public Rack - Nordica Ave & Higgins Ave,casual,3,8.16
+Public Rack - Neenah & Dakin,casual,3,6.78
+Public Rack - Montrose Ave & Lavergne Ave,casual,3,13.07
+Public Rack - Mont Clare Ave & Higgins Ave,casual,3,31.48
+Public Rack - Michigan Ave & 119th St,casual,3,6.09
+Public Rack - Menard Ave & Agusta Blvd,casual,3,12.02
+Public Rack - Lemont Ave & Keating Ave,casual,3,23.24
+Public Rack - Lavergne Ave & Belle Plaine Ave,casual,3,37.22
+Public Rack - Laporte Ave & Armitage Ave,casual,3,11.67
+Public Rack - Kolin Ave & Archer Ave,casual,3,11.23
+Public Rack - King Dr & Oakwood Blvd,casual,3,13.66
+Public Rack - Kimbark Ave & 63rd St,casual,3,9.53
+Public Rack - Kildare Ave & Division Ave,casual,3,14.33
+Public Rack - Kildare Ave & 63rd St,casual,3,7.21
+Public Rack - Keeler Ave & 26th St,casual,3,6.9
+Public Rack - Kedzie Ave & 64th St - SE,casual,3,9.81
+Public Rack - Jeffery Blvd & 81st St,casual,3,17.09
+Public Rack - Indiana Ave & 111th St,casual,3,31.86
+Public Rack - Hermitage & 83rd St,casual,3,46.45
+Public Rack - Harvey Ave & North Ave,casual,3,21.21
+Public Rack - Harriet E Sayre Public School,casual,3,14.68
+Public Rack - Forest Glen Station,casual,3,21.09
+Public Rack - Forest Glen & Peterson,casual,3,29.28
+Public Rack - Fairfield Ave & 63rd St,casual,3,9.64
+Public Rack - Ewing Ave & Indianapolis Ave,casual,3,14.04
+Public Rack - Ewing Ave & 96th St N,casual,3,20.8
+Public Rack - Ewing Ave & 95th St,casual,3,39.5
+Public Rack - Ewing Ave & 106th St NW,casual,3,6.56
+Public Rack - Evans Ave & 63rd St,casual,3,2.99
+Public Rack - Emerald Ave & 43rd St,casual,3,16.79
+Public Rack - Elston Ave & Gunnison St,casual,3,24.72
+Public Rack - Claremont Ave & 71st St,casual,3,28.68
+Public Rack - Cicero Ave & Le Moyne St - midblock,casual,3,24.96
+Public Rack - Champlain Ave & 134th St,casual,3,11.45
+Public Rack - Central Park Ave & Fillmore St,casual,3,17.39
+Public Rack - Central Ave & Corcoran Pl,casual,3,24.67
+Public Rack - Canfield & Victoria,casual,3,8.67
+Public Rack - California Ave & Touhy Ave - midblock,casual,3,23.97
+Public Rack - California Ave & Touhy Ave - SW,casual,3,27.49
+Public Rack - California Ave & Pershing Rd,casual,3,19.13
+Public Rack - California & 87th,casual,3,33.99
+Public Rack - Bryn Mawr Ave & Milwaukee Ave,casual,3,28.54
+Public Rack - Brighton Park Branch Chicago Library,casual,3,10.42
+Public Rack - Baltimore Ave & 132nd St,casual,3,6.71
+Public Rack - Austin Ave & Wellington Ave - midblock,casual,3,21.35
+Public Rack - Austin Ave & Archer Ave,casual,3,8.51
+Public Rack - Ashland Ave & 71st St,casual,3,11.37
+Public Rack - 63rd & Western Ave S,casual,3,32.86
+Ozark Ave & Addison St,casual,3,12.44
+Narragansett Ave & Fullerton Ave,casual,3,11.47
+Morgan St & 87th St,casual,3,7.33
+Michigan Ave & 119th St,casual,3,21.82
+Menard Ave & Dakin St - midblock,casual,3,23.7
+Martin Luther King Dr & 44th St,casual,3,23.76
+Mackinaw Ave & 108th St,casual,3,10.51
+Laflin St & 51st St,casual,3,17.77
+Lafayette Ave & 87th St - SW,casual,3,10.76
+Kimball Ave & Carmen Ave,casual,3,7.09
+Kilbourn Ave & Belden Ave,casual,3,27.44
+Kedzie Ave & 83rd St,casual,3,12.94
+Kedvale Ave & 63rd St,casual,3,13.93
+Harding Ave & 47th St,casual,3,13.1
+Halsted St & 95th St - SW,casual,3,6.61
+Ewing Ave & 112th St,casual,3,55.01
+Ellis Ave & 132nd Pl,casual,3,94.94
+Damen Ave & 81st St,casual,3,20.11
+Damen Ave & 47th St,casual,3,35.16
+Cottage Grove & 85th St,casual,3,12.09
+Cicero Ave & Cortland St - midblock,casual,3,10.4
+Cicero Ave & Altgeld St,casual,3,10.81
+Bishop St & 46th St,casual,3,24.59
+Avers Ave & Irving Park Rd,casual,3,24.61
+Austin Ave & Wrightwood Ave,casual,3,11.24
+Ashland Ave & 45th St,casual,3,19.22
+Artesian Ave & Marquette Rd,casual,3,19.9
+111th St - Morgan Park Metra,casual,3,12.81
+Woodlawn & 103rd,casual,2,3.13
+Wood St & 84th St,casual,2,34.8
+Waller Ave & Chicago Ave,casual,2,32.43
+Scottsdale Park,casual,2,16.54
+Sawyer Ave & Lawrence Ave,casual,2,24.63
+Pullman - Planet Fitness,casual,2,10.1
+Pulaski Rd & 84th St,casual,2,62.83
+Public Rack - William J Onahan Public School,casual,2,28.73
+Public Rack - Whipple St & 26th St,casual,2,19.09
+Public Rack - Western Blvd & 53rd St,casual,2,25.04
+Public Rack - Western Ave & 106th St - East,casual,2,5.25
+Public Rack - Western Ave & 104th St - East,casual,2,21.56
+Public Rack - Wentworth Park,casual,2,5.3
+Public Rack - Wentworth Ave & 79th St,casual,2,29.33
+Public Rack - Wallace St & 119th St,casual,2,28.71
+Public Rack - Walden Pkwy & 99th St,casual,2,8.06
+Public Rack - Wabash Ave & 87th St,casual,2,23.83
+Public Rack - W. Talcott & N. Oriole,casual,2,14.12
+Public Rack - Vincennes Ave & 99th St,casual,2,11.62
+Public Rack - Vincennes Ave & 77th St,casual,2,14.85
+Public Rack - Tuley (Murray) Park,casual,2,12.59
+Public Rack - Throop St & 109th Pl,casual,2,5.67
+Public Rack - St Louis & Columbus,casual,2,7.79
+Public Rack - Rutherford & 53rd,casual,2,18.1
+Public Rack - Rockwell & 111th St,casual,2,5.03
+Public Rack - Pulaski Rd & 5th Ave,casual,2,26.29
+Public Rack - Pulaski & Ardmore,casual,2,17.43
+Public Rack - Pulaski & 74th,casual,2,13.42
+Public Rack - Plainfield Ave & Irving Park Rd,casual,2,35.09
+Public Rack - Parnell Ave & 98th St,casual,2,22.14
+Public Rack - Ozark Ave & Addison St,casual,2,6.13
+Public Rack - Oak Park & Higgins,casual,2,24.2
+Public Rack - Newcastle & Archer,casual,2,9.44
+Public Rack - Milwaukee Ave & Warner Ave,casual,2,11.19
+Public Rack - Menard Ave & Madison St,casual,2,14.34
+Public Rack - McVicker Ave & Grand Ave,casual,2,3.23
+Public Rack - McVicker & 52nd,casual,2,35.28
+Public Rack - Mason Ave & Roosevelt Rd,casual,2,9.17
+Public Rack - Marshfield Ave & 87th St,casual,2,19.74
+Public Rack - Lorel Ave & Chicago Ave,casual,2,12.1
+Public Rack - Lamon Ave & Erie St,casual,2,26.17
+Public Rack - Lake Park Ave & 47th St,casual,2,65.54
+Public Rack - Laflin St &51st ST,casual,2,14.0
+Public Rack - Laflin St & 51st St,casual,2,7.05
+Public Rack - Kostner & Bryn Mawr,casual,2,51.57
+Public Rack - King Dr & 71st St,casual,2,9.37
+Public Rack - Kenneth Ave & 63rd St W,casual,2,4.35
+Public Rack - Kedzie Ave & Walnut St,casual,2,8.12
+Public Rack - Kedzie Ave & 54th Pl,casual,2,9.6
+Public Rack - Kedzie & 103rd St - East,casual,2,10.13
+Public Rack - Kedvale Ave & 63rd St W,casual,2,10.88
+Public Rack - Jeffery Blvd & 67th St,casual,2,29.29
+Public Rack - Halsted St & 95th St - SE,casual,2,4.61
+Public Rack - Halsted St & 41st St,casual,2,34.17
+Public Rack - Halsted St & 102nd St,casual,2,19.25
+Public Rack - Green St & 103rd St,casual,2,12.19
+Public Rack - Ewing Ave & 102nd St,casual,2,14.69
+Public Rack - East End Ave & 87th St,casual,2,44.74
+Public Rack - Cottage Grove Ave & 98th St,casual,2,8.14
+Public Rack - Cottage Grove & 86th St,casual,2,2.32
+Public Rack - Christiana Ave & 111th St,casual,2,8.05
+Public Rack - Chappel Ave & 71st St,casual,2,5.13
+Public Rack - Central Park Ave & Fulton Blvd,casual,2,4.91
+Public Rack - Central Park Ave & 16th St,casual,2,5.34
+Public Rack - Central & Leland,casual,2,17.86
+Public Rack - Central & Berteau,casual,2,9.88
+Public Rack - Buffalo Ave & 89th St,casual,2,8.72
+Public Rack - Ashland Ave & 63rd St,casual,2,22.59
+Public Rack - Aida Food Market,casual,2,20.53
+Public Rack - 63rd & Western Ave N,casual,2,25.09
+Public Rack - 2302 S Pulaski Rd,casual,2,7.07
+Princeton Ave & 43rd St,casual,2,5.38
+Plainfield Ave & Irving Park Rd,casual,2,13.03
+Pittsburgh Ave & Irving Park,casual,2,17.46
+Paulina Ave & 87th St,casual,2,3.65
+Oleander Ave & Addison St,casual,2,15.74
+Nordica Ave & Addison St,casual,2,13.68
+Newland Ave & Diversey Ave,casual,2,19.21
+Mt Greenwood Library - North,casual,2,10.53
+Mason Ave & Roosevelt Rd,casual,2,26.83
+Maryland Ave & 87th ST,casual,2,14.21
+Martin Luther King Dr & 69th St,casual,2,16.52
+Marshfield Ave & 45th St,casual,2,8.82
+Lawrence Ave & 103rd St,casual,2,21.6
+Langley Ave & 79th St,casual,2,29.65
+Lake Park Ave & 44th St,casual,2,39.46
+Kimbark Ave & 63rd St,casual,2,14.53
+Kildare Ave & 85th St,casual,2,50.89
+Keeler Ave & Madison St,casual,2,25.6
+Keeler Ave & 55th St,casual,2,21.36
+Keeler Ave & 26th St,casual,2,4.98
+Kedzie Ave & 64th St - SE,casual,2,143.15
+Ingleside Ave & 79th St,casual,2,6.67
+Houston Ave & 91st St,casual,2,4.17
+Harper Ave & 63rd St,casual,2,14.33
+Hamlin Ave & Chicago Ave,casual,2,12.99
+Halsted St & 95th St - SE,casual,2,2.95
+Halsted St & 80th St,casual,2,5.85
+Halsted St & 64th St,casual,2,10.71
+Halsted St & 41st St,casual,2,14.87
+Grand Ave & North Ave,casual,2,18.99
+Ewing Ave & 96th St,casual,2,13.57
+Ewing Ave & 101st St,casual,2,19.63
+Eggleston Ave & 69th St (*),casual,2,1421.41
+Eggleston Ave & 115th St,casual,2,16.47
+Cottage Grove Ave & 92nd St,casual,2,23.24
+Cottage Grove Ave & 75th St,casual,2,10.36
+Cottage Grove Ave & 111th St,casual,2,6.24
+Claremont Ave & 71st St,casual,2,15.38
+Christiana Ave & 111th St,casual,2,11.03
+Chappel Ave & 71st St,casual,2,6.88
+Champlain Ave & 134th St,casual,2,50.32
+Calumet Ave & 103rd St,casual,2,6.92
+California Ave & Ogden Ave,casual,2,27.64
+Back of the Yards Park,casual,2,33.33
+Avenue J & 112th St,casual,2,17.67
+Ashland Ave & 71st St,casual,2,6.42
+Ashland Ave & 45th St - midblock south,casual,2,7.13
+10101 S Stony Island Ave,casual,2,19.56
+Zapata Academy,casual,1,3.63
+Yale Ave & 119th St,casual,1,52.38
+Whipple St & Irving Park Rd,casual,1,3.98
+Western Ave & 106th St - West,casual,1,23.95
+Vincennes Ave & 87th St,casual,1,98.15
+Torrence Ave & 98th St,casual,1,18.52
+The Montessori School of Englewood,casual,1,28.62
+Stony Is Ave & 73rd St,casual,1,5.93
+Spaulding Ave & Foster Ave,casual,1,8.67
+Sawyer Ave & Bryn Mawr Ave - SE,casual,1,3.58
+Sawyer Ave & 111th St,casual,1,25.25
+Sacramento Blvd & Washington Blvd,casual,1,16.17
+Public Rack - Yates Ave & 100th St,casual,1,14.13
+Public Rack - Yale Ave & 119th St,casual,1,1.25
+Public Rack - Wolcott Ave & 61st St,casual,1,24.83
+Public Rack - Wilbur Wright College North,casual,1,24.73
+Public Rack - Western Ave & 111th St - NW,casual,1,1.32
+Public Rack - Wentworth Ave & 103rd St,casual,1,8.85
+Public Rack - Washtenaw Ave & 63rd St,casual,1,5.68
+Public Rack - Waller Ave & Chicago Ave,casual,1,19.75
+Public Rack - Torrence Ave & 103rd St,casual,1,17.23
+Public Rack - State St & 47th st,casual,1,15.53
+Public Rack - St Louis & 83rd,casual,1,11.08
+Public Rack - Springfield Ave & 63rd St,casual,1,2.67
+Public Rack - Spaulding Ave & 71st St,casual,1,54.58
+Public Rack - Sangamon St & 79th St,casual,1,47.52
+Public Rack - Saginaw Ave & 93rd St,casual,1,19.08
+Public Rack - Roswell B. Mason Elementary School,casual,1,42.08
+Public Rack - Rockwell Ave & 71st St,casual,1,21.75
+Public Rack - Racine Ave & 76th,casual,1,32.48
+Public Rack - Pullman Community Center,casual,1,7.6
+Public Rack - Pulaski Rd & Polk St,casual,1,1.88
+Public Rack - Pulaski Rd & 40th St,casual,1,14.75
+Public Rack - Princeton Ave & 99th Pl,casual,1,7.87
+Public Rack - Princeton Ave & 43rd St,casual,1,18.35
+Public Rack - Perry Ave & 111th St,casual,1,103.7
+Public Rack - Peoria St & 60th St,casual,1,12.3
+Public Rack - Paul Revere Elementary School,casual,1,14.52
+Public Rack - Parnell Ave & 119th St,casual,1,42.52
+Public Rack - Ozanam Ave & Devon Ave,casual,1,23.22
+Public Rack - Osceola Ave & Touhy Ave,casual,1,20.08
+Public Rack - Oketo & Northwest Hwy,casual,1,5.38
+Public Rack - Oglesby Ave & 105th St,casual,1,46.45
+Public Rack - Odell & Talcott,casual,1,46.6
+Public Rack - Oakley Ave & 50th Pl,casual,1,23.33
+Public Rack - Norwood Park,casual,1,18.67
+Public Rack - Northwest Hwy & Raven St,casual,1,7.6
+Public Rack - Northwest Hwy & Highland Ave,casual,1,8.88
+Public Rack - Normal Blvd & 61st Pl,casual,1,36.27
+Public Rack - Nina Ave & Avondale Ave,casual,1,3.22
+Public Rack - Newcastle Ave & Wellington Ave,casual,1,33.0
+Public Rack - New England Ave & Grace St,casual,1,1.92
+Public Rack - Morgan St & 95th St,casual,1,15.9
+Public Rack - Morgan St & 87th St,casual,1,6.63
+Public Rack - Michigan Ave & 67th St,casual,1,21.17
+Public Rack - Michigan Ave & 125th Pl,casual,1,9.23
+Public Rack - Michigan Ave & 113th St,casual,1,96.88
+Public Rack - Miami Ave & Milwaukee Ave,casual,1,9.98
+Public Rack - May St & 78th St,casual,1,9.32
+Public Rack - Mason Ave & Archer Ave,casual,1,4.93
+Public Rack - Mason & Archer,casual,1,12.68
+Public Rack - Martin Luther King Dr & 69th St,casual,1,32.93
+Public Rack - Maplewood Ave & 63rd St,casual,1,10.5
+Public Rack - Mackinaw Ave & 106th St,casual,1,13.57
+Public Rack - Lowe Ave & 94th St,casual,1,47.57
+Public Rack - Lotus Ave & Harrison St,casual,1,276.32
+Public Rack - Loomis St & 87th St,casual,1,10.93
+Public Rack - Loomis Blvd & 47th St,casual,1,3.37
+Public Rack - Longwood Dr & 95th St,casual,1,14.7
+Public Rack - Leoti Ave & Central Ave (south),casual,1,20.08
+Public Rack - Leland Ave & Melvina Ave,casual,1,18.85
+Public Rack - Langley Ave & 87th St,casual,1,8.78
+Public Rack - Langley Ave & 105th Pl,casual,1,19.98
+Public Rack - Lafayette Ave & 87th St SW,casual,1,8.6
+Public Rack - Lafayette Ave & 87th St - NW,casual,1,7.15
+Public Rack - Komensky Ave & 59th St,casual,1,21.8
+Public Rack - King Dr & 83rd St,casual,1,17.77
+Public Rack - Keeler Ave & Madison St S,casual,1,5.45
+Public Rack - Keef Ave & South Chicago Ave,casual,1,8.32
+Public Rack - Kedzie Ave & 61st Pl,casual,1,14.08
+Public Rack - Kedzie & 71st,casual,1,16.1
+Public Rack - Kedvale Ave & 63rd St,casual,1,9.3
+Public Rack - Irving Park Rd & Melvina Ave,casual,1,10.25
+Public Rack - Independence Blvd & Roosevelt,casual,1,70.43
+Public Rack - Houston Ave & 91st St,casual,1,15.3
+Public Rack - Houston Ave & 131st St,casual,1,28.17
+Public Rack - Houston Ave & 130th St,casual,1,2.72
+Public Rack - Horner & 85th,casual,1,14.45
+Public Rack - Homan Ave & Lake St,casual,1,15.5
+Public Rack - Homan Ave & 111th St,casual,1,7.02
+Public Rack - Higgins Ave & Neva Ave,casual,1,11.25
+Public Rack - Harper Ave & 63rd St,casual,1,1.37
+Public Rack - Harlem and W. 59th,casual,1,59.72
+Public Rack - Hamlin & 72nd,casual,1,8.57
+Public Rack - Hamilton Park,casual,1,11.1
+Public Rack - Halsted St & 95th St - SW,casual,1,41.55
+Public Rack - Halsted St & 80th St,casual,1,14.73
+Public Rack - Halsted St & 76th St,casual,1,4.58
+Public Rack - Halsted St & 63rd St,casual,1,4.45
+Public Rack - Halsted St & 109th St,casual,1,18.48
+Public Rack - Hale Ave & 111th St,casual,1,26.6
+Public Rack - Grand Ave & Lawndale Ave,casual,1,13.48
+Public Rack - Ewing Ave & 99th St,casual,1,6.15
+Public Rack - Ewing Ave & 101st St,casual,1,11.7
+Public Rack - Emerald Ave & 45th St,casual,1,41.82
+Public Rack - Ellis Ave & 132nd Pl,casual,1,153.07
+Public Rack - Elizabeth St & 115th St,casual,1,39.62
+Public Rack - East End Ave & 75th St,casual,1,62.37
+Public Rack - Devon Ave & Minnehaha Ave (east),casual,1,13.03
+Public Rack - Devon Ave & Central Ave,casual,1,21.92
+Public Rack - Damen Ave & 80th St,casual,1,17.13
+Public Rack - Crandon Ave & 80th St,casual,1,10.92
+Public Rack - Cottage Grove Ave & 89th Pl,casual,1,6.15
+Public Rack - Cottage Grove Ave & 87th St,casual,1,10.5
+Public Rack - Cottage Grove & 85th St,casual,1,4.55
+Public Rack - Clyde Ave & 87th St,casual,1,1.97
+Public Rack - Central Ave & Congress Pkwy,casual,1,34.78
+Public Rack - Central Ave & Adams St,casual,1,3.72
+Public Rack - California & 82nd,casual,1,28.08
+Public Rack - Buffalo Ave & 133rd St,casual,1,12.85
+Public Rack - Brandon Ave & 91st St,casual,1,29.67
+Public Rack - Brainerd Park,casual,1,11.13
+Public Rack - Bishop St & 81st St,casual,1,61.47
+Public Rack - Bishop St & 46th St,casual,1,49.28
+Public Rack - Baltimore Ave & 134th St,casual,1,8.98
+Public Rack - Avenue J & 106th St,casual,1,8.82
+Public Rack - Avenue J & 102nd St,casual,1,10.83
+Public Rack - Ave L & 105th St,casual,1,24.98
+Public Rack - Austin Branch Chicago Public Library,casual,1,7.97
+Public Rack - Ashland Ave & 73rd St,casual,1,41.45
+Public Rack - Ashburn Metra,casual,1,28.28
+Public Rack - Archer Park,casual,1,13.28
+Public Rack - Al Raby School,casual,1,4.07
+Public Rack - Ada St & 79th St,casual,1,5.67
+Public Rack - Ada St & 119th St,casual,1,8.78
+Public Rack - 63rd St and Natoma Ave,casual,1,15.07
+Public Rack - 53rd St & Indiana Ave,casual,1,7.35
+Public Rack - 10101 S Stony Island Ave,casual,1,6.62
+Piotrowski Park,casual,1,28.63
+Perry Ave & 108th Pl,casual,1,5.2
+Penn Elementary School / KIPP Ascend Middle School,casual,1,193.4
+Pawel Bialowas - Test- PBSC charging station,casual,1,2.58
+Paul Revere Elementary School,casual,1,10.47
+Parnell Ave & 119th St,casual,1,11.68
+Parnell Ave & 103rd St,casual,1,24.63
+Park Manor Elementary School,casual,1,1.98
+Orville T Bright School,casual,1,47.08
+OH Charging Stx - Test,casual,1,4.83
+Normal Ave & 72nd St,casual,1,9.6
+Newcastle Ave & Wellington Ave,casual,1,2.28
+Newcastle Ave & Belmont Ave,casual,1,16.72
+N Hampden Ct & W Diversey Ave,casual,1,8.98
+Muskegon Ave & 89th St,casual,1,78.92
+Morgan St & 95th St,casual,1,20.08
+Michigan Ave & 113th St,casual,1,11.25
+Michigan Ave & 110th St,casual,1,39.17
+Menard Ave & Madison St,casual,1,8.97
+Menard Ave & Grand Ave,casual,1,25.58
+Menard Ave & Belmont Ave,casual,1,37.53
+Menard Ave & Agusta Blvd,casual,1,9.18
+Melvina Ave & Belmont Ave,casual,1,1.22
+McVicker Ave & Grand Ave,casual,1,30.97
+May St & 63rd St,casual,1,21.27
+Marshfield Ave & 87th St,casual,1,62.77
+Marquette Ave & 83rd St,casual,1,10.3
+MTV WH - Cassette Repair,casual,1,66.27
+MTL-ECO5.1-01,casual,1,3.63
+Lorel Ave & Chicago Ave,casual,1,3.32
+Longwood Dr & 95th St,casual,1,41.68
+Longwood Dr & 111th St,casual,1,4.83
+Legler Regional Library,casual,1,22.3
+Laramie Ave & Warwick Ave,casual,1,16.55
+Laramie Ave & Belmont Ave,casual,1,17.63
+Laflin St & 79th St,casual,1,83.53
+Kostner Ave & Belmont Ave,casual,1,20.03
+King Dr & 83rd St,casual,1,3.55
+Kildare Ave & Washignton Blvd,casual,1,19.38
+Kildare Ave & Division Ave,casual,1,310.4
+Kedzie & 103rd St - West,casual,1,10.3
+Kedzie & 103rd St - East,casual,1,8.95
+James Madison School,casual,1,29.12
+Honore St & 87th St - SE,casual,1,20.87
+Homan Ave & 26th St,casual,1,11.52
+Hamilton Park,casual,1,34.45
+Halsted St & 76th St,casual,1,17.23
+Green St & 103rd St,casual,1,109.98
+Forrestville Ave & 47th St,casual,1,33.52
+Ewing Ave & Indianapolis Ave,casual,1,1.03
+Ewing Ave & 106th St,casual,1,6.08
+Emerald Ave & 45th St,casual,1,24.6
+East End Ave & 75th St,casual,1,22.4
+Drexel Ave & 87th St,casual,1,5.88
+Cottage Grove Ave & 91st St,casual,1,4.42
+Cottage Grove & 84th St,casual,1,2.77
+Corliss Ave & 133rd St,casual,1,42.37
+Columbus Ave & 79th St,casual,1,6.27
+Colfax Ave & 83rd St,casual,1,11.4
+City Rack - Albany Ave & 103rd St,casual,1,10.97
+Cicero Ave & Le Moyne St - midblock,casual,1,33.43
+Christiana Ave & Bryn Mawr Ave,casual,1,8.33
+Chopin Park,casual,1,4.03
+Central Ave & George St,casual,1,12.32
+Canty Elementary School,casual,1,53.57
+Brighton Park Branch Chicago Library,casual,1,4.88
+Brandon Ave & 91st St,casual,1,2.28
+Bennett Ave & 96th St,casual,1,96.93
+Baltimore Ave & 133rd St,casual,1,3.23
+Baltimore Ave & 132nd St,casual,1,10.32
+Avondale Ave & Addison St,casual,1,18.07
+Avers Ave & Ogden Ave,casual,1,7.55
+Austin Ave & Roscoe St,casual,1,8.33
+Ashland Ave & 46th St,casual,1,12.03
+Albany Ave & 111th St - NW,casual,1,25.63
+Albany Ave & 103rd St,casual,1,12.7
+Ada St & 119th St,casual,1,12.28
+Ada St & 117th St,casual,1,30.9
+410,casual,1,28.47

@@ -1,0 +1,4 @@
+rideable_type,total_casual_count,total_member_count,avg_casual_ride_by_rideable_type_in_mins,avg_member_ride_by_rideable_type_in_mins
+classic_bike,2996277,5482003,25.77,13.45
+docked_bike,1686843,1784486,57.05,16.25
+electric_bike,1862374,2586875,17.52,11.47
